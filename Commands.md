@@ -5,11 +5,11 @@ There are commands for many functions useful to ASCII-art. These are listed belo
 **Command** | **Function**
 ---- | ----
 `<x : String>` | Prints `x`.
-`<x : Number>` | Prints a line `x` characters long. The character used is automatic between `|`, `\\`, `/` and `-`.
+`<x : Number>` | Prints a line `x` characters long. The character used is automatic between `|`, `` \ ``, `/` and `-`.
 `Ｐ<x : Directions><y : String>` | Prints `y` in the directions in `x`. The cursor is not moved.
-`Ｐ<x : Directions><y : Number>` | Prints a line `x` characters long in the directions in `x`. The character used is automatic between `|`, `\\`, `/` and `-`. The cursor is not moved.
+`Ｐ<x : Directions><y : Number>` | Prints a line `x` characters long in the directions in `x`. The character used is automatic between `|`, `` \ ``, `/` and `-`. The cursor is not moved.
 `Ｐ<x : String>` | Prints `x`. The cursor is not moved.
-`Ｐ<x : Number>` | Prints a line `x` characters long. The character used is automatic between `|`, `\\`, `/` and `-`. The cursor is not moved.
+`Ｐ<x : Number>` | Prints a line `x` characters long. The character used is automatic between `|`, `` \ ``, `/` and `-`. The cursor is not moved.
 `Ｂ<x : Number><y : Number><z : String>` | Prints a rectangle `x` characters wide, `y` characters tall, and using the first character of `z` as the border.
 `Ｒ<x : Number><y : Number>` | Prints a rectangle `x` characters wide, `y` characters tall. The border characters are automatic between `+`, `|` and `-`.
 `Ｇ{<x : Direction><y : Number>}<z : String>` | Prints a polygon with sides in `x` with the lengths in `y` and directions, and the `z` used to fill, repeating from the origin. If the polygon cannot be closed, it will not be filled.

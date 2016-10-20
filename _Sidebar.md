@@ -1,4 +1,4 @@
-**[Home](https://github.com/somebody1234/Charcoal/wiki)**
+**[[Home]]**
 
 **[[Tutorial]]**
 

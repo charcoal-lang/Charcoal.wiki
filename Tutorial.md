@@ -4,8 +4,8 @@
 There are many flags you can use to specify how you want to use Charcoal.
 
 Flag | Long | Type | Details
----- | ---- | ----
-| `str` | Path to the file of code. If the file extension is `.cl`, the file extension can be excluded.
+---- | ---- | ---- | ----
+None | None | `str` | Path to the file of code. If the file extension is `.cl`, the file extension can be excluded.
 `-c` | `--code` | `str` | Code.
 `-i` | `--input` | `str` | Input(s). If more than one is specified, the program is run with each one as a separate testcase. The interpreter tries to parse each input as a Python list. If this fails, the input is split by newlines if the input has more than one line, else it is split by spaces.
 `-o` | `--output` | `str` | Outputs. If this is used, the interpreter will how many testcases produce expected output.

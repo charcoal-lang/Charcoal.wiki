@@ -10,7 +10,7 @@ These are any run of printable ASCII characters and `¶`. Command characters can
 These are any Greek lowercase letter: `αβγδεζηθικλμνξπρσςτυφχψω`. Note that omicron `ο` has been left out because it looks too similar to an `o`.
 
 ## Arrows
-These are any Unicode arrow: `←↑→↓↖↗↘↙↶`.
+These are any Unicode arrow: `←↑→↓↖↗↘↙`.
 
 ## Commands and Operators
 These are prefix. More information can be found [[here|Commands]] and [[here|Operators]].

@@ -3,6 +3,20 @@
 ## Using Charcoal
 There are many flags you can use to specify how you want to use Charcoal.
 
+Flag | Long | Type | Details
+---- | ---- | ----
+| `str` | Path to the file of code. If the file extension is `.cl`, the file extension can be excluded.
+`-c` | `--code` | `str` | Code.
+`-i` | `--input` | `str` | Input(s). If more than one is specified, the program is run with each one as a separate testcase. The interpreter tries to parse each input as a Python list. If this fails, the input is split by newlines if the input has more than one line, else it is split by spaces.
+`-o` | `--output` | `str` | Outputs. If this is used, the interpreter will how many testcases produce expected output.
+`-rif` | `--rawinputfile` | `str` | Path to a file with raw input, treated as a singular input.
+`-if` | `--inputfile` | `str` | Path to a file with input, parsed the same way as input, but treated as multiple inputs.
+`-of` | `--outputfile` | `str` | Path to a file with output, parsed the same way as input.
+`-qt` | `--quiettesting` | `boolean` | If this is enabled, testcase output will not be shown.
+`-cs` | `--canvasstep` | `int` | Changes canvas step interval in milliseconds (default 500).
+`-e` | `--normalencoding` | `boolean` | Parse input using Charcoal's custom codepage.
+`-a` | `--astify` | `boolean` | If this is enabled, the AST of the code is printed before it is executed.
+
 ## Types
 Name | Short form | Succinct mode | Verbose mode
 ---- | ---- | ---- | ----

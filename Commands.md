@@ -16,6 +16,8 @@ None | `Print` | `num` | Prints a line `x` characters long. The character used i
 `Ｒ` | `Rectangle` | `num num` | Prints a rectangle `x` characters wide, `y` characters tall. The border characters are automatic between `+`, `|` and `-`.
 `Ｇ` | `Polygon` | `{dir num} str` | Prints a polygon with sides in `x` with the lengths in `y` and directions, and the `z` used to fill, repeating from the origin. If the polygon cannot be closed, it will not be filled.
 `Ｇ` | `Polygon` | `mdr num str` | Prints a polygon with sides in `x`, all with length `y`, and the `z` used to fill, repeating from the origin. If the polygon cannot be closed, it will not be filled.
+`ＧＨ` | `PolygonHollow` | `{dir num} str` | Prints a polygon with sides in `x` with the lengths in `y` and directions, and the `z` used for the sides, repeating from the origin. Polygon is not autoclosed or filled.
+`ＧＨ` | `PolygonHollow` | `mdr num str` | Prints a polygon with sides in `x`, all with length `y`, and the `z` used for the sides, repeating from the origin. Polygon is not autoclosed or filled.
 `Ｍ` | `Move` | `num dir` | Move `x` characters in the direction of `y`.
 `Ｍ` | `Move` | `dir` | Move one character in the direction of `y`.
 `↶` | `PivotLeft` | `num` | Rotate the cursor 45 degrees counterclockwise `x` times.

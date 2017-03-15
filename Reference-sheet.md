@@ -26,8 +26,8 @@ Variable | `var` | One of `αβγδεζηθικλμνξπρσςτυφχψω` | O
 Literal | `lit` | An `int`, `str`, or `var` | An `int`, `str`, or `var`
 Direcion | `dir` | One of `←↑→↓↖↗↘↙` | One of `:Left`, `:Right`, `:Up`, `:Down`, `:UpLeft`, `:UpRight`, `:DownLeft` and `:DownRight`.
 Multidirection | `mdr` | A run of `+X*|-\/<>^KLTVY7¬←↑→↓↖↗↘↙` | A run of `:+`, `:X`, `:All`, `:Vertical`, `:Horizontal`, `:\ `, `:/`, `:<`, `:>`, `:^`, `:K`, `:L`, `:T`, `:V`, `:Y`, `:7`, `:¬`, `:Left`, `:Right`, `:Up`, `:Down`, `:UpLeft`, `:UpRight`, `:DownLeft` and `:DownRight`.
-Command | `cmd` | See [[Command]]. | See [[Command]].
-Operator | `op` | See [[Operator]]. | See [[Operator]].
+Command | `cmd` | See [[Commands]]. | See [[Commands]].
+Operator | `op` | See [[Operators]]. | See [[Operators]].
 Dyad | `dy` | A dyadic operator. | A dyadic operator.
 Monad | `mn` | A monadic operator. | A monadic operator.
 Nilad | `nl` | A niladic operator. | A niladic operator.

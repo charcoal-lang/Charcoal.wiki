@@ -114,7 +114,7 @@ If there is a variable, input is instead stored in the variable, and nothing is 
 
 `ＨＦ` is `RefreshFor` - the same as `for` but with a numeric delay in milliseconds before `x`.
 
-Similarly, `ＨＷ` is `RefreshFor` - the same as `while` but with a numeric delay in milliseconds before `x`.
+Similarly, `ＨＷ` is `RefreshWhile` - the same as `while` but with a numeric delay in milliseconds before `x`.
 
 Finally we have `⎇`, the ternary operator. This accepts three expressions `x`, `y` and `z`, returning `y` if `x` evaluates to true else `z`.
 

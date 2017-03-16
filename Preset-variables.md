@@ -9,5 +9,6 @@ Charcoal has a few variables set to a certain value by default.
 `δ` | Fifth input.
 `γ` | Lowercase letters from `a` to `z`.
 `β` | Uppercase letters from `A` to `Z`.
-`α` | 10.
-`ω` | The empty string.
+`α` | The empty string.
+`ω` | 10.
+`ψ` | 1000.

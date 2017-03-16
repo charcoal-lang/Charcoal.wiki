@@ -13,4 +13,4 @@ These are any Greek lowercase letter: `αβγδεζηθικλμνξπρσςτυ�
 These are any Unicode arrow: `←↑→↓↖↗↘↙`.
 
 ## Commands and Operators
-These are prefix. More information can be found [[here|Commands]] and [[here|Operators]].
+These are prefix. More information can be found [[here (for commands)|Commands]] and [[here (for operators)|Operators]].

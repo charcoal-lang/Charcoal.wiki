@@ -7,7 +7,7 @@ These are just normal integers, but using `⁰¹²³⁴⁵⁶⁷⁸⁹` instead 
 These are any run of printable ASCII characters and `¶`. Command characters can be included by escaping them with `´`.
 
 ## Variables
-These are any Greek lowercase letter: `αβγδεζηθικλμνξπρσςτυφχψω`. Note that omicron `ο` has been left out because it looks too similar to an `o`.
+These are any Greek lowercase letter: `αβγδεζηθικλμνξπρσςτυφχψω`. Note that omicron `ο` has been left out because it looks too similar to an `o`. Some variables have [[preset values|Preset Variables]].
 
 ## Arrows
 These are any Unicode arrow: `←↑→↓↖↗↘↙`.

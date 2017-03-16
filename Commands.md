@@ -4,9 +4,7 @@ There are commands for many functions useful to ASCII-art. These are listed belo
 
 **Command** | **Verbose** | **Argument types** | **Function**
 ---- | ---- | ---- | ----
-`Ｓ` | `InputString` | | Returns the next input as a string.
 `Ｓ` | `InputString` | `var` | Stores the next string input as a string in `x`.
-`Ｎ` | `InputNumber` | | Returns the next input as a number.
 `Ｎ` | `InputNumber` | `var` | Stores the next string input as a number in `x`.
 
 ### Output and Movement

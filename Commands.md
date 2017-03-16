@@ -47,9 +47,9 @@ None | `Print` | `num` | Prints a line `x` characters long. The character used i
 `‖Ｃ` | `ReflectCopy` | `dir` | Reflect the canvas in direction `x`, the axis being perpendicular to `x`. The original is kept and the axis is reflected.
 `⟲Ｃ` | `RotateCopy` | `num` | Rotate the canvas 45 degrees counterclockwise `x` times, with the pivot at the bottom right of the canvas. The original is kept.
 `⟲Ｃ` | `RotateCopy` | `num dir` | Rotate the canvas 45 degrees counterclockwise `x` times, with the pivot at the specified corner of the canvas. The original is kept.
-`‖Ｔ` | `ReflectTransform` | `dir` | Reflect the canvas in direction `x`, the axis being perpendicular to `x`. The original is kept, the axis is reflected and characters are flipped if possible.
-`‖Ｔ` | `ReflectTransform` | `{dir}` | Reflect the canvas in each direction in `x` one at a time, the axis being perpendicular to `x`. The original is kept, the axis is reflected and characters are flipped if possible.
-`⟲Ｔ` | `RotateTransform` | `num` | Rotate the canvas 90 degrees counterclockwise `x` times, with the pivot at the bottom right of the canvas. The original is kept and characters are rotated if possible.
+`‖Ｔ` | `ReflectTransform` | `dir` | Reflect the canvas in direction `x`, the axis being perpendicular to `x`. The axis is reflected and characters are flipped if possible.
+`‖Ｔ` | `ReflectTransform` | `{dir}` | Reflect the canvas in each direction in `x` one at a time, the axis being perpendicular to `x`. The axis is reflected and characters are flipped if possible.
+`⟲Ｔ` | `RotateTransform` | `num` | Rotate the canvas 90 degrees counterclockwise `x` times, with the pivot at the bottom right of the canvas. Characters are rotated if possible.
 `‖Ｍ` | `ReflectMirror` | `dir` | Reflect the canvas in direction `x`, the axis being perpendicular to `x`. The original is kept, the axis is not reflected and characters are flipped if possible.
 `‖Ｍ` | `ReflectMirror` | `{dir}` | Reflect the canvas in direction `x`, the axis being perpendicular to `x`. The original is kept, the axis is not reflected and characters are flipped if possible.
 `‖Ｏ` | `ReflectOverlap` | `dir` | Reflect the canvas in direction `x`, the axis being perpendicular to `x`. The axis is not reflected.

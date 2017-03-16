@@ -3,10 +3,11 @@
 ## Using Charcoal
 There are many flags you can use to specify how you want to use Charcoal.
 
-Flag | Long | Type | Details
+**Flag** | **Long** | **Type** | **Details**
 ---- | ---- | ---- | ----
 None | None | `str` | Path to the file of code. If the file extension is `.cl`, the file extension can be excluded.
-`-c` | `--code` | `str` | Code.
+`-h` | `--help` | `boolean` | Show command-line usage help and exit.
+`-c` | `--code` | `str` | Code to interpret.
 `-i` | `--input` | `str` | Input(s). If more than one is specified, the program is run with each one as a separate testcase. The interpreter tries to parse each input as a Python list. If this fails, the input is split by newlines if the input has more than one line, else it is split by spaces.
 `-o` | `--output` | `str` | Outputs. If this is used, the interpreter will how many testcases produce expected output.
 `-rif` | `--rawinputfile` | `str` | Path to a file with raw input, treated as a singular input.
@@ -16,9 +17,23 @@ None | None | `str` | Path to the file of code. If the file extension is `.cl`, 
 `-cs` | `--canvasstep` | `int` | Changes canvas step interval in milliseconds (default 500).
 `-e` | `--normalencoding` | `boolean` | Parse input using Charcoal's custom codepage.
 `-a` | `--astify` | `boolean` | If this is enabled, the AST of the code is printed before it is executed.
+`-oa` | `--onlyastify` | `boolean` | If this is enabled, the AST of the code is printed. The code is not executyed.
+`-p` | `--prompt` | `boolean` | Prompt for input.
+`-r` | `--repl` | `boolean` | Open a REPL instead of interpreting code.
+`-rs` | `--restricted` | `boolean` | Disable file I/O and realtime input.
+`-w` | `--whitespace` | `boolean` | Ignore all whitespace unless prefixed by a `´`.
+`-Wam` | `--Wambiguities` | `boolean` | Warn of any code that is ambiguous to parse.
+`-s` | `--stepcanvas` | `boolean` | Pause canvas every time it is changed.
+`-nt` | `--nothrottle` | `boolean` | Don't throttle `Dump`.
+`-dv` | `--deverbosify` | `boolean` | Turn verbose code into normal code.
+`-v` | `--verbose` | `boolean` | Run code, assuming it is written in verbose mode.
+`-sl` | `--showlength` | `boolean` | Show the length of the code.
+`-t` | `--test` | `boolean` | Run unit tests and exit.
+`-dc` | `--disablecompression` | `boolean` | Disable compression when deverbosifying code.
+`-hd` | `--hexdump` | `boolean` | Show the xxd hexdump of the code.
 
 ## Types
-Name | Short form | Succinct mode | Verbose mode
+**Name** | **Short form** | **Succinct mode** | **Verbose mode**
 ---- | ---- | ---- | ----
 Integer | `int` | A run of `⁰¹²³⁴⁵⁶⁷⁸⁹` | A run of `0123456789`
 String | `str` | A run of ASCII printables (` ` to `~`), or a compressed string (more about this later) | A string delimited with `"` or `'`, processed with Unicode unescaping

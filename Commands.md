@@ -20,6 +20,7 @@ None | `Print` | `num` | Prints a line `x` characters long. The character used i
 `Ｐ` | `Multiprint` | `str` | Prints `x`. The cursor is not moved.
 `Ｐ` | `Multiprint` | `num` | Prints a line `x` characters long. The character used is automatic between `|`, `\ `, `/` and `-`. The cursor is not moved.
 `Ｂ` | `Box` | `num num str` | Prints a rectangle `x` characters wide, `y` characters tall, and using the first character of `z` as the border.
+`ＵＯ` | `Oblong` | `num num str` | Prints a rectangle `x` characters wide, `y` characters tall, and using `z` as the fill, repeating `z` if needed.
 `ＵＲ` | `Rectangle` | `num num` | Prints a rectangle `x` characters wide, `y` characters tall. The border characters are automatic between `+`, `|` and `-`.
 `Ｇ` | `Polygon` | `{dir num} str` | Prints a polygon with sides in `x` with the lengths in `y` and directions, and the `z` used to fill, repeating from the origin. If the polygon cannot be closed, it will not be filled.
 `Ｇ` | `Polygon` | `mdr num str` | Prints a polygon with sides in `x`, all with length `y`, and the `z` used to fill, repeating from the origin. If the polygon cannot be closed, it will not be filled.

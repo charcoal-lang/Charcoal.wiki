@@ -70,3 +70,4 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 **Operator** | **Verbose** | **Arguments** | **Returns**
 `ＫＤ` | `PeekDirection` | `exp dir` | The cells in a line of length `x` in the direction `y` from the cursor, including the cell under the cursor.
 `Ｅ` | `Each`/`Map` | `exp exp` | An array `arr` where `arr[i]` is `y(x[i])`.
+`ＵＰ` | `PythonFunction` | `str lst` | Gets the function with a return value `x` from Python, and runs it with `y` as arguments.

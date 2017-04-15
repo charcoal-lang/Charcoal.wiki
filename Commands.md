@@ -71,8 +71,8 @@ None | `Print` | `num` | Prints a line `x` characters long. The character used i
 `¿` | `if` | `exp bdy` | If `x` evaluates to truthy, run `y`.
 `Ｆ` | `for` | `exp bdy` | Iterate over `x`, running `y` once per iteration. The loop variable is stored in the first free variable in `ικλμνξπρςστυφχψωαβγδεζηθ`. If `x` is a number, iterate over `range(x)` instead.
 `Ｗ` | `while` | `exp bdy` | Iterate while `x` is true, running `y` once per iteration. The result of `x` is stored in the first free variable in `ικλμνξπρςστυφχψωαβγδεζηθ`.
-`ＨＦ` | `RefreshFor` | `num exp bdy` | Iterate over `y`, running `z` and refreshing once per iteration with a minimum of `x` milliseconds timeout before the screen will be refreshed again. The loop variable is stored in the first free variable in `ικλμνξπρςστυφχψωαβγδεζηθ`. If `y` is a number, iterate over `range(y)` instead.
-`ＨＷ` | `RefreshWhile` | `num exp bdy` | Iterate while `y` is true, running `z` and refreshing once per iteration with a minimum of `x` milliseconds timeout before the screen will be refreshed again. The result of `y` is stored in the first free variable in `ικλμνξπρςστυφχψωαβγδεζηθ`.
+`ＲＦ` | `RefreshFor` | `num exp bdy` | Iterate over `y`, running `z` and refreshing once per iteration with a minimum of `x` milliseconds timeout before the screen will be refreshed again. The loop variable is stored in the first free variable in `ικλμνξπρςστυφχψωαβγδεζηθ`. If `y` is a number, iterate over `range(y)` instead.
+`ＲＷ` | `RefreshWhile` | `num exp bdy` | Iterate while `y` is true, running `z` and refreshing once per iteration with a minimum of `x` milliseconds timeout before the screen will be refreshed again. The result of `y` is stored in the first free variable in `ικλμνξπρςστυφχψωαβγδεζηθ`.
 
 ### Display
 **Command** | **Verbose** | **Argument types** | **Function**

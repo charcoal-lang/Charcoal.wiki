@@ -49,7 +49,7 @@ Nilad | `nl` | A niladic operator. | A niladic operator.
 Expression | `exp` | A `lit`, `lst`, `dy exp exp`, `mn exp`, or `nl`
 Body | `bdy` | A command, or multiple commands surrounded by `«»` | A command, or multiple commands surrounded by `{}`
 List | `lst` | A list of `lit`, delimited by `⟦⟧` | | A list of `lit`, delimited by `[]`
-Arrow list | `als` | A list of `arw`, delimited by `⟦⟧` | | A list of `arw`, delimited by `[]`
+Arrow list | `dls` | A list of `dir`, delimited by `⟦⟧` | | A list of `arw`, delimited by `[]`
 Separator | `sep` | `¦` | One of `,;`
 
 <!-- TODO: arrow list and multidirectional -->

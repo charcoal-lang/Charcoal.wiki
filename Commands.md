@@ -43,25 +43,56 @@ None | `Print` | `num` | Prints a line `x` characters long. The character used i
 ### High-level canvas operation
 **Command** | **Verbose** | **Argument types** | **Function**
 ---- | ---- | ---- | ----
-`‖` | `Reflect` | `dir` | Reflect the canvas in direction `x`, the axis being perpendicular to `x`.
+`‖` | `Reflect` | `dir` | Reflect the canvas in direction `x`.
 `⟲` | `Rotate` | | Rotate the canvas 90 degrees counterclockwise.
 `⟲` | `Rotate` | `num` | Rotate the canvas 45 degrees counterclockwise `x` times.
-`‖Ｃ` | `ReflectCopy` | `dir` | Reflect the canvas in direction `x`, the axis being perpendicular to `x`. The original is kept and the axis is reflected.
+`‖Ｃ` | `ReflectCopy` | | Reflect the canvas right. The original is kept and the axis is reflected.
+`‖Ｃ` | `ReflectCopy` | `dir` | Reflect the canvas in direction `x`. The original is kept and the axis is reflected.
+`‖Ｃ` | `ReflectCopy` | `dls` | Call `ReflectCopy` for each direction in `x`.
 `⟲Ｃ` | `RotateCopy` | | Rotate the canvas 90 degrees counterclockwise, with the pivot at the bottom right of the canvas. The original is kept.
 `⟲Ｃ` | `RotateCopy` | `dir` | Rotate the canvas 90 degrees counterclockwise, with the pivot at the specified corner of the canvas. The original is kept.
-`⟲Ｃ` | `RotateCopy` | `num` | Rotate the canvas 45 degrees counterclockwise `x` times, with the pivot at the bottom right of the canvas. The original is kept.
-`⟲Ｃ` | `RotateCopy` | `dir num` | Rotate the canvas 45 degrees counterclockwise `x` times, with the pivot at the specified corner of the canvas. The original is kept.
+`⟲Ｃ` | `RotateCopy` | `num` | Rotate the canvas 45 degrees counterclockwise `x` times, with the pivot at the bottom right of the canvas. The original is kept. If `x` is a number literal greater than 10, `RotateCopy` is carried out on the original canvas once for each digit.
+`⟲Ｃ` | `RotateCopy` | `dir num` | Rotate the canvas 45 degrees counterclockwise `x` times, with the pivot at the specified corner of the canvas. The original is kept. If `x` is a number literal greater than 10, `RotateCopy` is carried out on the original canvas once for each digit.
+`‖Ｔ` | `ReflectTransform` | | Reflect the canvas right, the axis being perpendicular to `x`. The axis is reflected and characters are flipped if possible.
 `‖Ｔ` | `ReflectTransform` | `dir` | Reflect the canvas in direction `x`, the axis being perpendicular to `x`. The axis is reflected and characters are flipped if possible.
-`‖Ｔ` | `ReflectTransform` | `{dir}` | Reflect the canvas in each direction in `x` one at a time, the axis being perpendicular to `x`. The axis is reflected and characters are flipped if possible.
+`‖Ｔ` | `ReflectTransform` | `dls` | Call `ReflectTransform` for each direction in `x`.
 `⟲Ｔ` | `RotateTransform` | | Rotate the canvas 90 degrees counterclockwise, with the pivot at the bottom right of the canvas. Characters are rotated if possible.
 `⟲Ｔ` | `RotateTransform` | `num` | Rotate the canvas 45 degrees counterclockwise `x` times, with the pivot at the bottom right of the canvas. Characters are rotated if possible.
 `⟲Ｐ` | `RotatePrism` | | Rotate the canvas 90 degrees counterclockwise, with the pivot at the bottom right of the canvas. The original is kept and characters are rotated if possible.
 `⟲Ｐ` | `RotatePrism` | `dir` | Rotate the canvas 90 degrees counterclockwise, with the pivot at the specified corner of the canvas. The original is kept and characters are rotated if possible.
-`⟲Ｐ` | `RotatePrism` | `num` | Rotate the canvas 45 degrees counterclockwise `x` times, with the pivot at the bottom right of the canvas. The original is kept and characters are rotated if possible.
-`⟲Ｐ` | `RotatePrism` | `dir num` | Rotate the canvas 45 degrees counterclockwise `x` times, with the pivot at the specified corner of the canvas. The original is kept and characters are rotated if possible.
+`⟲Ｐ` | `RotatePrism` | `num` | Rotate the canvas 45 degrees counterclockwise `x` times, with the pivot at the bottom right of the canvas. The original is kept and characters are rotated if possible. If `x` is a number literal greater than 10, `RotatePrism` is carried out on the original canvas once for each digit.
+`⟲Ｐ` | `RotatePrism` | `dir num` | Rotate the canvas 45 degrees counterclockwise `y` times, with the pivot at the specified corner of the canvas. The original is kept and characters are rotated if possible. If `y` is a number literal greater than 10, `RotatePrism` is carried out on the original canvas once for each digit.
+`‖Ｍ` | `ReflectMirror` | | Reflect the canvas right, the axis being perpendicular to `x`. The original is kept, the axis is not reflected and characters are flipped if possible.
 `‖Ｍ` | `ReflectMirror` | `dir` | Reflect the canvas in direction `x`, the axis being perpendicular to `x`. The original is kept, the axis is not reflected and characters are flipped if possible.
-`‖Ｍ` | `ReflectMirror` | `{dir}` | Reflect the canvas in direction `x`, the axis being perpendicular to `x`. The original is kept, the axis is not reflected and characters are flipped if possible.
-`‖Ｏ` | `ReflectOverlap` | `dir` | Reflect the canvas in direction `x`, the axis being perpendicular to `x`. The axis is not reflected.
+`‖Ｍ` | `ReflectMirror` | `dls` | Call `ReflectMirror` for each direction in `x`.
+`‖Ｏ` | `ReflectOverlap` | | Reflect the canvas right. The axis is not reflected.
+`‖Ｏ` | `ReflectOverlap` | `dir` | Reflect the canvas in direction `x`. The axis is not reflected.
+`‖Ｏ` | `ReflectOverlap` | `dls` | Call `ReflectOverlap` for each direction in `x`.
+`‖ＯＯ` | `ReflectOverlapOverlap` | `num` | Reflect the canvas right. The axis and `x` lines closest to it are not reflected.
+`‖ＯＯ` | `ReflectOverlapOverlap` | `dir num` | Reflect the canvas in direction `x`. The axis and `y` lines closest to it are not reflected.
+`‖ＯＯ` | `ReflectOverlapOverlap` | `dls num` | Call `ReflectOverlapOverlap` with `y` for each direction in `x`.
+`‖Ｂ` | `ReflectButterfly` | | Reflect the canvas right. The axis is not reflected and characters are reflected if possible.
+`‖Ｂ` | `ReflectButterfly` | `dir` | Reflect the canvas in direction `x`. The axis is not reflected and characters are reflected if possible.
+`‖Ｂ` | `ReflectButterfly` | `dls` | Call `ReflectOverlap` for each direction in `x`.
+`‖ＢＯ` | `ReflectButterflyOverlap` | `num` | Reflect the canvas right. The axis and `x` lines closest to it are not reflected and characters are reflected if possible.
+`‖ＢＯ` | `ReflectButterflyOverlap` | `dir num` | Reflect the canvas in direction `x`. The axis and `y` lines closest to it are not reflected and characters are reflected if possible.
+`‖ＢＯ` | `ReflectButterflyOverlap` | `dls num` | Call `ReflectButterflyOverlap` with `y` for each direction in `x`.
+`⟲Ｏ` | `RotateOverlap` | | Rotate the canvas 90 degrees counterclockwise, with the pivot on the character at the bottom right of the canvas. The original is kept and characters are rotated if possible.
+`⟲Ｏ` | `RotateOverlap` | `dir` | Rotate the canvas 90 degrees counterclockwise, with the pivot on the character at the specified corner of the canvas. The original is kept.
+`⟲Ｏ` | `RotateOverlap` | `num` | Rotate the canvas 45 degrees counterclockwise `x` times, with the pivot on the character at the bottom right of the canvas. The original is kept. If `x` is a number literal greater than 10, `RotateOverlap` is carried out on the original canvas once for each digit.
+`⟲Ｏ` | `RotateOverlap` | `dir num` | Rotate the canvas 45 degrees counterclockwise `y` times, with the pivot on the character at the specified corner of the canvas. The original is kept. If `y` is a number literal greater than 10, `RotateOverlap` is carried out on the original canvas once for each digit.
+`⟲ＯＯ` | `RotateOverlapOverlap` | `num` | Rotate the canvas 90 degrees counterclockwise, with the pivot on the character at the bottom right of the canvas, shifted `x/2` cells up and to the left. The original is kept and characters are rotated if possible.
+`⟲ＯＯ` | `RotateOverlapOverlap` | `dir num` | Rotate the canvas 90 degrees counterclockwise, with the pivot on the character at the specified corner of the canvas, shifted `y/2` cells in the opposite direction to `x`. The original is kept.
+`⟲ＯＯ` | `RotateOverlapOverlap` | `num num` | Rotate the canvas 45 degrees counterclockwise `x` times, with the pivot on the character at the bottom right of the canvas, shifted `y/2` cells up and to the left. The original is kept. If `x` is a number literal greater than 10, `RotateOverlapOverlap` is carried out on the original canvas once for each digit.
+`⟲ＯＯ` | `RotateOverlapOverlap` | `dir num num` | Rotate the canvas 45 degrees counterclockwise `y` times, with the pivot on the character at the specified corner of the canvas, shifted `z/2` cells in the opposite direction to `x`. The original is kept. If `y` is a number literal greater than 10, `RotateOverlapOverlap` is carried out on the original canvas once for each digit.
+`⟲Ｓ` | `RotateShutter` | | Rotate the canvas 90 degrees counterclockwise, with the pivot on the character at the bottom right of the canvas. The original is kept and characters are rotated if possible.
+`⟲Ｓ` | `RotateShutter` | `dir` | Rotate the canvas 90 degrees counterclockwise, with the pivot on the character at the specified corner of the canvas. The original is kept and characters are rotated if possible.
+`⟲Ｓ` | `RotateShutter` | `num` | Rotate the canvas 45 degrees counterclockwise `x` times, with the pivot on the character at the bottom right of the canvas. The original is kept and characters are rotated if possible. If `x` is a number literal greater than 10, `RotateShutter` is carried out on the original canvas once for each digit.
+`⟲Ｓ` | `RotateShutter` | `dir num` | Rotate the canvas 45 degrees counterclockwise `y` times, with the pivot on the character at the specified corner of the canvas. The original is kept and characters are rotated if possible. If `y` is a number literal greater than 10, `RotateShutter` is carried out on the original canvas once for each digit.
+`⟲ＳＯ` | `RotateShutterOverlap` | `num` | Rotate the canvas 90 degrees counterclockwise, with the pivot on the character at the bottom right of the canvas, shifted `x/2` cells up and to the left. The original is kept and characters are rotated if possible.
+`⟲ＳＯ` | `RotateShutterOverlap` | `dir num` | Rotate the canvas 90 degrees counterclockwise, with the pivot on the character at the specified corner of the canvas, shifted `y/2` cells in the opposite direction to `x`. The original is kept and characters are rotated if possible.
+`⟲ＳＯ` | `RotateShutterOverlap` | `num num` | Rotate the canvas 45 degrees counterclockwise `x` times, with the pivot on the character at the bottom right of the canvas, shifted `y/2` cells up and to the left. The original is kept and characters are rotated if possible. If `x` is a number literal greater than 10, `RotateShutterOverlap` is carried out on the original canvas once for each digit.
+`⟲ＳＯ` | `RotateShutterOverlap` | `dir num num` | Rotate the canvas 45 degrees counterclockwise `y` times, with the pivot on the character at the specified corner of the canvas, shifted `z/2` cells in the opposite direction to `x`. The original is kept and characters are rotated if possible. If `y` is a number literal greater than 10, `RotateShutterOverlap` is carried out on the original canvas once for each digit.
 `Ｃ` | `Copy` | `num num` | Copy the canvas `x` characters right and `y` characters down.
 
 ### Control flow

@@ -132,7 +132,7 @@ Below is a list of directions and the directions they expand to:
 |`+`|Right, Down, Left, Up|
 |`X`|Up Right, Down Right, Down Left, Up Left|
 |`*`|Right, Down Right, Down, Down Left, Left, Up Left, Up, Up Right|
-|`|`|Up, Down|
+|`\|`|Up, Down|
 |`-`|Left, Right|
 |`\`|Up Left, Down Right|
 |`/`|Up Right, Down Left|

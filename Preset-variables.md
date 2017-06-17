@@ -7,8 +7,11 @@ Charcoal has a few variables set to a certain value by default.
 `ζ` | Third input.
 `ε` | Fourth input.
 `δ` | Fifth input.
-`γ` | Lowercase letters from `a` to `z`.
-`β` | Uppercase letters from `A` to `Z`.
-`α` | The empty string.
-`ω` | 10.
-`ψ` | 1000.
+`γ` | ASCII printables.
+`β` | Lowercase letters from `a` to `z`.
+`α` | Uppercase letters from `A` to `Z`.
+`ω` | The empty string.
+`ψ` | Null byte.
+`χ` | 10.
+`φ` | 1000.
+`υ` | An empty list.

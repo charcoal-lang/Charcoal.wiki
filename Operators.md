@@ -33,7 +33,7 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 **Operator** | **Verbose** | **Returns**
 ---- | ---- | ----
 `⁺` | `Add`/`Plus` | `x+y`.
-⁻` | `Subtract`/`Minus` |  `x-y`.
+`⁻` | `Subtract`/`Minus` |  `x-y`.
 `×` | `Multiply`/`Times` | `x*y`.
 `÷` | `Divide` | `x/y`.
 `﹪` | `Modulo` | `x%y`. Note that this can be used to format strings.

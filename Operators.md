@@ -35,7 +35,8 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 `⁺` | `Add`/`Plus` | `x+y`.
 `⁻` | `Subtract`/`Minus` |  `x-y`.
 `×` | `Multiply`/`Times` | `x*y`.
-`÷` | `Divide` | `x/y`.
+`÷` | `IntDivide`/`IntegerDivide` | `x//y`.
+`∕` | `Divide` | `x/y`.
 `﹪` | `Modulo` | `x%y`. Note that this can be used to format strings.
 `⁼` | `Equals` | Whether `x` is equal to `y`.
 `‹` | `Less` | `<`

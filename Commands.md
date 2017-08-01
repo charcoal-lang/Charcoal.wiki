@@ -15,13 +15,18 @@ None | `Print` | `dir str` | Prints `y` in the directions in `x`.
 None | `Print` | `dir num` | Prints a line `x` characters long in the directions in `x`. The character used is automatic between <code>&#124;</code>, `\ `, `/` and `-`.
 None | `Print` | `str` | Prints `x`.
 None | `Print` | `num` | Prints a line `x` characters long. The character used is automatic between <code>&#124;</code>, `\ `, `/` and `-`.
-`Ｐ` | `Multiprint` | `dir str` | Prints `y` in the directions in `x`. The cursor is not moved.
-`Ｐ` | `Multiprint` | `dir num` | Prints a line `x` characters long in the directions in `x`. The character used is automatic between <code>&#124;</code>, `\ `, `/` and `-`. The cursor is not moved.
+`Ｐ` | `Multiprint` | `mdr str` | Prints `y` in the directions in `x`. The cursor is not moved.
+`Ｐ` | `Multiprint` | `mdr num` | Prints a line `x` characters long in the directions in `x`. The character used is automatic between <code>&#124;</code>, `\ `, `/` and `-`. The cursor is not moved.
 `Ｐ` | `Multiprint` | `str` | Prints `x`. The cursor is not moved.
 `Ｐ` | `Multiprint` | `num` | Prints a line `x` characters long. The character used is automatic between <code>&#124;</code>, `\ `, `/` and `-`. The cursor is not moved.
-`Ｂ` | `Box` | `num num str` | Prints a rectangle `x` characters wide, `y` characters tall, and using the first character of `z` as the border.
-`ＵＯ` | `Oblong` | `num num str` | Prints a rectangle `x` characters wide, `y` characters tall, and using `z` as the fill, repeating `z` if needed.
-`ＵＲ` | `Rectangle` | `num num` | Prints a rectangle `x` characters wide, `y` characters tall. The border characters are automatic between `+`, <code>&#124;</code> and `-`.
+`Ｂ` | `Box` | `num str` | Prints a square `x` characters wide and tall, and using `y` as the border, repeating `y` if needed. Moves the cursor down one line.
+`Ｂ` | `Box` | `num num` | Prints a rectangle `x` characters wide, `y` characters tall. The border characters are automatic between `+`, <code>&#124;</code> and `-`. The cursor is not moved.
+`Ｂ` | `Box` | `num num str` | Prints a rectangle `x` characters wide, `y` characters tall, and using `z` as the border, repeating `z` if needed. Moves the cursor down one line.
+`ＵＯ` | `Oblong` | `num str` | Prints a square `x` characters wide and tall, and using `y` as the fill, repeating `y` if needed. The cursor is not moved.
+`ＵＯ` | `Oblong` | `num num str` | Prints a rectangle `x` characters wide, `y` characters tall, and using `z` as the fill, repeating `z` if needed. The cursor is not moved.
+`ＵＲ` | `Rectangle` | `num num` | Prints a rectangle `x` characters wide, `y` characters tall. The border characters are automatic between `+`, <code>&#124;</code> and `-`. The cursor is not moved.
+`ＵＲ` | `Rectangle` | `num str` | Prints a square `x` characters wide and tall, and using `y` as the border, repeating `y` if needed. Moves the cursor down one line.
+`ＵＲ` | `Rectangle` | `num` | Prints a square `x` characters wide and tall. The border characters are automatic between `+`, <code>&#124;</code> and `-`. The cursor is not moved.
 `Ｇ` | `Polygon` | `{dir num} str` | Prints a polygon with sides in `x` with the lengths in `y` and directions, and the `z` used to fill, repeating from the origin. If the polygon cannot be closed, it will not be filled.
 `Ｇ` | `Polygon` | `mdr num str` | Prints a polygon with sides in `x`, all with length `y`, and the `z` used to fill, repeating from the origin. If the polygon cannot be closed, it will not be filled.
 `ＧＨ` | `PolygonHollow` | `{dir num} str` | Prints a polygon with sides in `x` with the lengths in `y` and directions, and the `z` used for the sides, repeating from the origin. Polygon is not autoclosed or filled.
@@ -34,11 +39,13 @@ None | `Print` | `num` | Prints a line `x` characters long. The character used i
 `ＵＥ` | `Extend` | `num num` | Puts an `x`-cell gap between every column, and a `y`-cell gap between every row.
 `Ｍ` | `Move` | `num dir` | Move the cursor `x` characters in the direction of `y`.
 `Ｍ` | `Move` | `dir` | Move the cursor one character in the direction of `x`.
+None | `Move` | `dir` | Move the cursor one character in the direction of `x`.
 `↶` | `PivotLeft` | `num` | Rotate the cursor 45 degrees counterclockwise `x` times.
 `↷` | `PivotRight` | `num` | Rotate the cursor 45 degrees clockwise `x` times.
 `↶` | `PivotLeft` | | Rotate the cursor 90 degrees left.
 `↷` | `PivotRight` | | Rotate the cursor 90 degrees right.
 `Ｊ` | `Jump` | `num num` | Jump `x` characters right, `y` characters down.
+`Ｊ` | `JumpTo` | `num num` | Jump to the position `x` characters right, `y` characters down from the original position.
 
 ### High-level canvas operation
 **Command** | **Verbose** | **Argument types** | **Function**
@@ -118,4 +125,5 @@ None | `Print` | `num` | Prints a line `x` characters long. The character used i
 `ＵＰ` | `PythonFunction` | `str lst` | Gets the function with no return value `x` from Python, and runs it with `y` as arguments. 
 `Ａ` | `Assign` | `exp var` | Assigns the result of `x` to `y`.
 `⊞` | `Push` | `exp exp` | Pushes `y` to `x`.
+`≡` | `switch` | `exp {exp bdy}` | Depending on the value of `x`, executes `z` where `x == y`.
 `≡` | `switch` | `exp {exp bdy} bdy` | Depending on the value of `x`, executes `z` where `x == y` or `a` if `x` does not match any `y`.

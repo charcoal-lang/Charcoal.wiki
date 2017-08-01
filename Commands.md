@@ -12,7 +12,7 @@ There are commands for many functions useful to ASCII-art. These are listed belo
 **Command** | **Verbose** | **Argument types** | **Function**
 ---- | ---- | ---- | ----
 None | `Print` | `dir str` | Prints `y` in the directions in `x`.
-None | `Print` | `dir num` | Prints a line `x` characters long in the directions in `x`. The character used is automatic between `|`, `\ `, `/` and `-`.
+None | `Print` | `dir num` | Prints a line `x` characters long in the directions in `x`. The character used is automatic between <code>&#124;</code>, `\ `, `/` and `-`.
 None | `Print` | `str` | Prints `x`.
 None | `Print` | `num` | Prints a line `x` characters long. The character used is automatic between `|`, `\ `, `/` and `-`.
 `Ｐ` | `Multiprint` | `dir str` | Prints `y` in the directions in `x`. The cursor is not moved.
@@ -21,7 +21,7 @@ None | `Print` | `num` | Prints a line `x` characters long. The character used i
 `Ｐ` | `Multiprint` | `num` | Prints a line `x` characters long. The character used is automatic between `|`, `\ `, `/` and `-`. The cursor is not moved.
 `Ｂ` | `Box` | `num num str` | Prints a rectangle `x` characters wide, `y` characters tall, and using the first character of `z` as the border.
 `ＵＯ` | `Oblong` | `num num str` | Prints a rectangle `x` characters wide, `y` characters tall, and using `z` as the fill, repeating `z` if needed.
-`ＵＲ` | `Rectangle` | `num num` | Prints a rectangle `x` characters wide, `y` characters tall. The border characters are automatic between `+`, `|` and `-`.
+`ＵＲ` | `Rectangle` | `num num` | Prints a rectangle `x` characters wide, `y` characters tall. The border characters are automatic between `+`, <code>&#124;</code> and `-`.
 `Ｇ` | `Polygon` | `{dir num} str` | Prints a polygon with sides in `x` with the lengths in `y` and directions, and the `z` used to fill, repeating from the origin. If the polygon cannot be closed, it will not be filled.
 `Ｇ` | `Polygon` | `mdr num str` | Prints a polygon with sides in `x`, all with length `y`, and the `z` used to fill, repeating from the origin. If the polygon cannot be closed, it will not be filled.
 `ＧＨ` | `PolygonHollow` | `{dir num} str` | Prints a polygon with sides in `x` with the lengths in `y` and directions, and the `z` used for the sides, repeating from the origin. Polygon is not autoclosed or filled.

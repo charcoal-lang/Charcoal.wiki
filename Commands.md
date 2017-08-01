@@ -14,11 +14,11 @@ There are commands for many functions useful to ASCII-art. These are listed belo
 None | `Print` | `dir str` | Prints `y` in the directions in `x`.
 None | `Print` | `dir num` | Prints a line `x` characters long in the directions in `x`. The character used is automatic between <code>&#124;</code>, `\ `, `/` and `-`.
 None | `Print` | `str` | Prints `x`.
-None | `Print` | `num` | Prints a line `x` characters long. The character used is automatic between `|`, `\ `, `/` and `-`.
+None | `Print` | `num` | Prints a line `x` characters long. The character used is automatic between <code>&#124;</code>, `\ `, `/` and `-`.
 `Ｐ` | `Multiprint` | `dir str` | Prints `y` in the directions in `x`. The cursor is not moved.
-`Ｐ` | `Multiprint` | `dir num` | Prints a line `x` characters long in the directions in `x`. The character used is automatic between `|`, `\ `, `/` and `-`. The cursor is not moved.
+`Ｐ` | `Multiprint` | `dir num` | Prints a line `x` characters long in the directions in `x`. The character used is automatic between <code>&#124;</code>, `\ `, `/` and `-`. The cursor is not moved.
 `Ｐ` | `Multiprint` | `str` | Prints `x`. The cursor is not moved.
-`Ｐ` | `Multiprint` | `num` | Prints a line `x` characters long. The character used is automatic between `|`, `\ `, `/` and `-`. The cursor is not moved.
+`Ｐ` | `Multiprint` | `num` | Prints a line `x` characters long. The character used is automatic between <code>&#124;</code>, `\ `, `/` and `-`. The cursor is not moved.
 `Ｂ` | `Box` | `num num str` | Prints a rectangle `x` characters wide, `y` characters tall, and using the first character of `z` as the border.
 `ＵＯ` | `Oblong` | `num num str` | Prints a rectangle `x` characters wide, `y` characters tall, and using `z` as the fill, repeating `z` if needed.
 `ＵＲ` | `Rectangle` | `num num` | Prints a rectangle `x` characters wide, `y` characters tall. The border characters are automatic between `+`, <code>&#124;</code> and `-`.

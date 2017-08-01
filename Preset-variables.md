@@ -1,17 +1,17 @@
 Charcoal has a few variables set to a certain value by default.
 
-**Variable** | **Value**
----- | ----
-`θ` | First input.
-`η` | Second input.
-`ζ` | Third input.
-`ε` | Fourth input.
-`δ` | Fifth input.
-`γ` | ASCII printables.
-`β` | Lowercase letters from `a` to `z`.
-`α` | Uppercase letters from `A` to `Z`.
-`ω` | The empty string.
-`ψ` | Null byte.
-`χ` | 10.
-`φ` | 1000.
-`υ` | An empty list.
+**Variable** | **Verbose** | **Value**
+---- | ---- | ----
+`θ` | `q` | First input.
+`η` | `h` | Second input.
+`ζ` | `z` | Third input.
+`ε` | `e` | Fourth input.
+`δ` | `d` | Fifth input.
+`γ` | `g` | ASCII printables.
+`β` | `b` | Lowercase letters from `a` to `z`.
+`α` | `a` | Uppercase letters from `A` to `Z`.
+`ω` | `w` | The empty string.
+`ψ` | `y` | Null byte.
+`χ` | `c` | 10.
+`φ` | `f` | 1000.
+`υ` | `u` | An empty list.

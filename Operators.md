@@ -1,4 +1,4 @@
-Operators are used to modify data and return it, for example to do arithmetic. They are classified as nilary, unary, binary or ternary depending on the number of arguments they take, and non-lazy or lazy depending on whether they take their arguments in evaluated form or non-evaluated form. There are also some operators that use their own syntax. In verbose mode they take the form of functions, similar to commands. Operands are denoted by `x`, `y` and `z` respectively.
+Operators are used to modify data and return it, for example to do arithmetic. They are classified as nilary, unary, binary or ternary depending on the number of arguments they take, and non-lazy or lazy depending on whether they take their arguments in evaluated form or non-evaluated form. There are also some operators that use their own syntax. In verbose mode they take the form of functions, similar to commands. Operands are denoted by `x`, `y`, `z` and `a` respectively.
 
 ## Non-lazy
 ### Nilary
@@ -19,7 +19,7 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 `Ｌ` | `Length` | The length of `x`.
 `¬` | `Not` | `False` if `x` is truthy, else `True` if `x` is falsy.
 `Ｉ` | `Cast` | `x` as a string if it is a number, or `x` as a number if it is a string.
-`‽` | `Random` | A random integer between 0 and `x`, each number having equal chance to appear.
+`‽` | `Random` | A random integer between 0 and `x`, each number having equal chance to appear, or a randomly selected character if `x` is a string or a random element if `x` is a list.
 `Ｖ` | `Evaluate`/`eval` | The result after executing `x` as a string.
 `⊟` | `Pop` | The last value in `x`, after removing it from `x`.
 `↧` | `Lowercase` | The lowercase equivalent of `x` if it has one.

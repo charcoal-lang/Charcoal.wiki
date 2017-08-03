@@ -34,6 +34,7 @@ None | `Print` | `num` | Prints a line `x` characters long. The character used i
 `¤` | `Fill` | `str` | If the cursor is in an empty space, fills the space with `x`, repeating `x` if needed.
 `ＵＢ` | `SetBackground` | `str` | Sets the background to `x`, padding if needed.
 `ＵＴ` | `ToggleTrim` | | Toggles whether output is right-padded.
+`Ｔ`| `Trim` | `num num` | Removes any part of the canvas outside a rectangle `x` characters wide and `y` characters tall, starting at the cursor, but not above or to the left of the origin.
 `⎚` | `Clear` | | Resets the canvas.
 `ＵＥ` | `Extend` | `num` | Puts an `x`-cell gap between every column.
 `ＵＥ` | `Extend` | `num num` | Puts an `x`-cell gap between every column, and a `y`-cell gap between every row.

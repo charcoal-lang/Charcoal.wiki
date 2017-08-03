@@ -28,12 +28,13 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 `⌈` | `Maximum` | The maximum value in `x`.
 `℅` | `Character`/`Ordinal`/`chr`/`ord` | The character code of `x` if `x` is a character, or the character `x` is the character code of if `x` is an integer.
 `⮌` | `Reverse` | `x` reversed.
+`～` | `BitwiseNot` | The 2's complement of `x`.
 
 ### Binary
 **Operator** | **Verbose** | **Returns**
 ---- | ---- | ----
 `⁺` | `Add`/`Plus` | `x+y`.
-`⁻` | `Subtract`/`Minus` |  `x-y`.
+`⁻` | `Subtract`/`Minus` |  `x-y`, or `x` with `y` deleted if both `x` and `y` are strings.
 `×` | `Multiply`/`Times` | `x*y`.
 `÷` | `IntDivide`/`IntegerDivide` | `x//y`.
 `∕` | `Divide` | `x/y`.
@@ -41,8 +42,9 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 `⁼` | `Equals` | Whether `x` is equal to `y`.
 `‹` | `Less` | `<`
 `›` | `Greater` | `>`
-`…·` | `InclusiveRange` | `[x, y]` over the integers.
-`…` | `Range` | `[x, y)` over the integers if both arguments are numbers, or `x` repeated and chopped to length `y`.
+`…·` | `InclusiveRange` | `[x, y]` over the integers or characters.
+`…` | `Range` | `[x, y)` over the integers or characters.
+`…` | `CycleChop` | `x` repeated and chopped to length `y`.
 `Ｘ` | `Exponentiate`/`Exponent`/`Power` | `x` to the power of `y`.
 `§` | `AtIndex` | `x[y]`, wrapping if needed.
 `⊞Ｏ` | `PushOperator` | `x` after pushing `y` to `x`.
@@ -53,6 +55,10 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 `◧` | `PadLeft` | The result of left-padding `x` with `y`.
 `◨` | `PadRight` | The result of right-padding `x` with `y`.
 `№` | `Count` | The number of occurrences of `y` in `x`.
+
+### Quaternary
+**Operator** | **Verbose** | **Returns**
+`✂` | `Slice` | Every `a` items of `x` starting at `y` until (but not including) `z`.
 
 ## Lazy
 ### Binary

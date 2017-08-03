@@ -58,6 +58,7 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 
 ### Quaternary
 **Operator** | **Verbose** | **Returns**
+---- | ---- | ----
 `✂` | `Slice` | Every `a` items of `x` starting at `y` until (but not including) `z`.
 
 ## Lazy

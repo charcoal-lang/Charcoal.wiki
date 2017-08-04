@@ -19,14 +19,14 @@ None | `Print` | `num` | Prints a line `x` characters long. The character used i
 `Ｐ` | `Multiprint` | `mdr num` | Prints a line `x` characters long in the directions in `x`. The character used is automatic between <code>&#124;</code>, `\ `, `/` and `-`. The cursor is not moved.
 `Ｐ` | `Multiprint` | `str` | Prints `x`. The cursor is not moved.
 `Ｐ` | `Multiprint` | `num` | Prints a line `x` characters long. The character used is automatic between <code>&#124;</code>, `\ `, `/` and `-`. The cursor is not moved.
-`Ｂ` | `Box` | `num str` | Prints a square `x` characters wide and tall, and using `y` as the border, repeating `y` if needed. Moves the cursor down one line.
-`Ｂ` | `Box` | `num num` | Prints a rectangle `x` characters wide, `y` characters tall. The border characters are automatic between `+`, <code>&#124;</code> and `-`. The cursor is not moved.
-`Ｂ` | `Box` | `num num str` | Prints a rectangle `x` characters wide, `y` characters tall, and using `z` as the border, repeating `z` if needed. Moves the cursor down one line.
-`ＵＯ` | `Oblong` | `num str` | Prints a square `x` characters wide and tall, and using `y` as the fill, repeating `y` if needed. The cursor is not moved.
-`ＵＯ` | `Oblong` | `num num str` | Prints a rectangle `x` characters wide, `y` characters tall, and using `z` as the fill, repeating `z` if needed. The cursor is not moved.
-`ＵＲ` | `Rectangle` | `num num` | Prints a rectangle `x` characters wide, `y` characters tall. The border characters are automatic between `+`, <code>&#124;</code> and `-`. The cursor is not moved.
-`ＵＲ` | `Rectangle` | `num str` | Prints a square `x` characters wide and tall, and using `y` as the border, repeating `y` if needed. Moves the cursor down one line.
-`ＵＲ` | `Rectangle` | `num` | Prints a square `x` characters wide and tall. The border characters are automatic between `+`, <code>&#124;</code> and `-`. The cursor is not moved.
+`Ｂ` | `Box` | `num str` | Prints a square `x` characters wide and tall, and using `y` as the border, repeating `y` if needed.
+`Ｂ` | `Box` | `num num` | Prints a rectangle `x` characters wide, `y` characters tall. The border characters are automatic between `+`, <code>&#124;</code> and `-`.
+`Ｂ` | `Box` | `num num str` | Prints a rectangle `x` characters wide, `y` characters tall, and using `z` as the border, repeating `z` if needed.
+`ＵＯ` | `Oblong` | `num str` | Prints a square `x` characters wide and tall, and using `y` as the fill, repeating `y` if needed.
+`ＵＯ` | `Oblong` | `num num str` | Prints a rectangle `x` characters wide, `y` characters tall, and using `z` as the fill, repeating `z` if needed.
+`ＵＲ` | `Rectangle` | `num num` | Prints a rectangle `x` characters wide, `y` characters tall. The border characters are automatic between `+`, <code>&#124;</code> and `-`.
+`ＵＲ` | `Rectangle` | `num str` | Prints a square `x` characters wide and tall, and using `y` as the border, repeating `y` if needed.
+`ＵＲ` | `Rectangle` | `num` | Prints a square `x` characters wide and tall. The border characters are automatic between `+`, <code>&#124;</code> and `-`.
 `Ｇ` | `Polygon` | `{dir num} str` | Prints a polygon with sides in `x` with the lengths in `y` and directions, and the `z` used to fill, repeating from the origin. If the polygon cannot be closed, it will not be filled.
 `Ｇ` | `Polygon` | `mdr num str` | Prints a polygon with sides in `x`, all with length `y`, and the `z` used to fill, repeating from the origin. If the polygon cannot be closed, it will not be filled.
 `ＧＨ` | `PolygonHollow` | `{dir num} str` | Prints a polygon with sides in `x` with the lengths in `y` and directions, and the `z` used for the sides, repeating from the origin. Polygon is not autoclosed or filled.

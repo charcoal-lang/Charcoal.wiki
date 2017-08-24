@@ -60,16 +60,27 @@ Separators can be placed after any literal, i.e. an `int`, `str`, or `var`.
 
 Strings delimited by `“”` are **compressed strings**. This means they are ASCII strings converted from base 96 or under (the 95 printables and newline) to base 255 (the full 8-bit codepage minus `”`). The first character in the string is the encoded character for the base.
 
-Strings delimited by `””` are **permuted compressed strings**. This means they are ASCII strings converted from base 96 or under to base 255. The first character in the string is the encoded index of the permutation number, the second is the encoded character for the base.
+Strings delimited by `””` with the character code of the first character under 120 are **permuted compressed strings**. This means they are ASCII strings converted from base 96 or under to base 255. The first character in the string is the encoded index of the permutation number, the second is the encoded character for the base.
 
 #### Permutation number
 The default order of the ASCII character set is whitespace, symbols, lowercase letters, numbers, and uppercase letters. An index is generated based on the number of uses of each type of character using this order as the base.
+
+Other strings delimited by `””` are various types of compressed strings. Below is a list of compression methods
+
+**Charcode** | **Character** | **Method**
+---- | ---- | ----
+120 | `x` | Raw (All characters in the codepage are escaped)
+121 | `y` | Dictionary (Unimplemented)
+122 | `z` | Charset (The character set is stored and indexed into)
+123 | `{` | Run-length encoding
+124 | `\|` | Brotli compression
+125 | `}` | LZMA compression
 
 ## Commands
 Pretty simple. In succinct mode it's just `<command><arguments : var>`, in verbose mode it's just `<command>(<arguments : var>)`. See more [here|Commands].
 
 ## Control Flow
-There are three kinds of control flow statements:  
+There are three kinds of control flow statements (five if you count variants with refresh separately):  
 
 ### Succinct
 
@@ -86,3 +97,15 @@ There are three kinds of control flow statements:
 `while (<condition : exp>) <body : bdy>`
 `RefreshFor(<delay : exp><iterable : exp>_<body : bdy>`  
 `RefreshWhile(<delay : exp><condition : exp>)<body : bdy>`
+
+## Input
+Charcoal tries three things to try to get a list of input
+
+### `ast.literal_eval`
+Charcoal first tries parsing the array as a Python array. This succeeds if the result is an array.
+
+### Split by newlines
+Charcoal then checks how many lines the input has. If it's more than one, then this succeeds.
+
+### Split by spaces
+If all else fails, Charcoal returns the input split by spaces.

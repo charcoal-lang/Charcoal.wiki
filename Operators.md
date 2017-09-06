@@ -29,22 +29,29 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 `℅` | `Character`/`Ordinal`/`chr`/`ord` | The character code of `x` if `x` is a character, or the character `x` is the character code of if `x` is an integer.
 `⮌` | `Reverse` | `x` reversed.
 `～` | `BitwiseNot` | The 2's complement of `x`.
+`Σ` | `Sum` | The sum of all elements in `x` if it is an array, digital sum if it is a number, sum of all numbers or digital sum if it is a string depending on whether it can be parsed as a single number.
+`Π` | `Product` | The product of all elements in `x` if it is an array, digital product if it is a number, product of all numbers or digital product if it is a string depending on whether it can be parsed as a single number.
+`⊕` | `Incremented`/`++` | `x+1` if it is a number, ... if it is a string. Vectorizes.
+`⊖` | `Decremented`/`++` | `x-1` if it is a number, ... if it is a string. Vectorizes.
+`⊗` | `Doubled`/`++` | `x*2` if it is a number, ... if it is a string. Vectorizes.
+`⊘` | `Halved`/`++` | `x/2` if it is a number, ... if it is a string. Vectorizes.
+`ＵＶ` | `PythonEvaluate`/`pyeval` | `eval(x)`.
 
 ### Binary
 **Operator** | **Verbose** | **Returns**
 ---- | ---- | ----
-`⁺` | `Add`/`Plus` | `x+y`.
-`⁻` | `Subtract`/`Minus` |  `x-y`, or `x` with `y` deleted if both `x` and `y` are strings.
-`×` | `Multiply`/`Times` | `x*y`.
-`÷` | `IntDivide`/`IntegerDivide` | `x//y`.
-`∕` | `Divide` | `x/y`.
+`⁺` | `Add`/`Plus` | `x+y`. Vectorizes.
+`⁻` | `Subtract`/`Minus` |  `x-y`, or `x` with `y` deleted if both `x` and `y` are strings. Vectorizes.
+`×` | `Multiply`/`Times` | `x*y`. Vectorizes.
+`÷` | `IntDivide`/`IntegerDivide` | `x//y`. Vectorizes.
+`∕` | `Divide` | `x/y`, or `x` split by `y` if `x` and `y` are strings, or `x` reduced using `y` if `y` is a function. Vectorizes.
 `﹪` | `Modulo` | `x%y`. Note that this can be used to format strings.
 `⁼` | `Equals` | Whether `x` is equal to `y`.
 `‹` | `Less` | `<`
 `›` | `Greater` | `>`
 `…·` | `InclusiveRange` | `[x, y]` over the integers or characters.
 `…` | `Range` | `[x, y)` over the integers or characters.
-`…` | `CycleChop` | `x` repeated and chopped to length `y`.
+`…` | `CycleChop`/`Mold` | `x` repeated and chopped to length `y`.
 `Ｘ` | `Exponentiate`/`Exponent`/`Power` | `x` to the power of `y`.
 `§` | `AtIndex` | `x[y]`, wrapping if needed.
 `⊞Ｏ` | `PushOperator` | `x` after pushing `y` to `x`.

@@ -32,9 +32,9 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 `Σ` | `Sum` | The sum of all elements in `x` if it is an array, digital sum if it is a number, sum of all numbers or digital sum if it is a string depending on whether it can be parsed as a single number.
 `Π` | `Product` | The product of all elements in `x` if it is an array, digital product if it is a number, product of all numbers or digital product if it is a string depending on whether it can be parsed as a single number.
 `⊕` | `Incremented`/`++` | `x+1` if it is a number, ... if it is a string. Vectorizes.
-`⊖` | `Decremented`/`++` | `x-1` if it is a number, ... if it is a string. Vectorizes.
-`⊗` | `Doubled`/`++` | `x*2` if it is a number, ... if it is a string. Vectorizes.
-`⊘` | `Halved`/`++` | `x/2` if it is a number, ... if it is a string. Vectorizes.
+`⊖` | `Decremented`/`--` | `x-1` if it is a number, ... if it is a string. Vectorizes.
+`⊗` | `Doubled`/`***` | `x*2` if it is a number, ... if it is a string. Vectorizes.
+`⊘` | `Halved`/`\\` | `x/2` if it is a number, ... if it is a string. Vectorizes.
 `ＵＶ` | `PythonEvaluate`/`pyeval` | `eval(x)`.
 
 ### Binary

@@ -11,6 +11,8 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 `ＫＭ` | `PeekMoore` | Cells in a Moore neighborhood around the cursor
 `ＫＶ` | `PeekVonNeumann` | Cells in a Von Neumann neighborhood around the cursor.
 `ＫＫ` | `Peek` | The character under the cursor.
+`ⅈ` | `x`/`i` | Current cursor x-position.
+`ⅉ` | `y`/`j` | Current cursor y-position.
 
 ### Unary
 **Operator** | **Verbose** | **Returns**

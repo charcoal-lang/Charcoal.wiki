@@ -143,3 +143,6 @@ None | `Move` | `dir` | Move the cursor one character in the direction of `x`.
 `⊞` | `Push` | `exp exp` | Pushes `y` to `x`.
 `≡` | `switch` | `exp {exp bdy}` | Depending on the value of `x`, executes `z` where `x == y`.
 `≡` | `switch` | `exp {exp bdy} bdy` | Depending on the value of `x`, executes `z` where `x == y` or `a` if `x` does not match any `y`.
+`≦`/`≧` | `MapAssign` | `op var` | Assigns the result of `op var` to `var`, where `op` is a non-lazy unary operator. Vectorises.
+`≦` | `MapAssignLeft` | `op exp var` | Assigns the result of `op exp var` to `var`, where `op` is a non-lazy binary operator. Vectorises.
+`≧` | `MapAssignRight` | `op exp var` | Assigns the result of `op var exp` to `var`, where `op` is a non-lazy binary operator. Vectorises.

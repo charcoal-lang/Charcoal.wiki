@@ -26,17 +26,24 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 `⊟` | `Pop` | The last value in `x`, after removing it from `x`.
 `↧` | `Lowercase` | The lowercase equivalent of `x` if it has one.
 `↥` | `Uppercase` | The uppercase equivalent of `x` if it has one.
-`⌊` | `Minimum` | The minimum value in `x`.
-`⌈` | `Maximum` | The maximum value in `x`.
+`⌊` | `Minimum`/`min`/`Floor` | The minimum value in `x`.
+`⌈` | `Maximum`/`max`/`Ceiling`/`ceil` | The maximum value in `x`.
 `℅` | `Character`/`Ordinal`/`chr`/`ord` | The character code of `x` if `x` is a character, or the character `x` is the character code of if `x` is an integer.
 `⮌` | `Reverse` | `x` reversed.
+`≕` | `GetVariable`/`getvar` | The value of the variable `x`.
+`″` | `Repeated` | Wolfram pattern-matching construct matching one or more of `x`.
+`‴` | `RepeatedNull` | Wolfram pattern-matching construct matching zero or more of `x`.
+`✂` | `Slice` | A new iterable containing the elements of `x`, if this is implemented in the underlying Python class.
+`…` | `Range` | Range from 0 to `x`, excluding `x`.
+`…·` | `InclusiveRange` | Range from 0 to `x`, including `x`.
 `～` | `BitwiseNot` | The 2's complement of `x`.
+`↔` | `Absolute`/`abs` | `abs(x)`.
 `Σ` | `Sum` | The sum of all elements in `x` if it is an array, digital sum if it is a number, sum of all numbers or digital sum if it is a string depending on whether it can be parsed as a single number.
 `Π` | `Product` | The product of all elements in `x` if it is an array, digital product if it is a number, product of all numbers or digital product if it is a string depending on whether it can be parsed as a single number.
-`⊕` | `Incremented`/`++` | `x+1` if it is a number, ... if it is a string. Vectorizes.
-`⊖` | `Decremented`/`--` | `x-1` if it is a number, ... if it is a string. Vectorizes.
-`⊗` | `Doubled`/`***` | `x*2` if it is a number, ... if it is a string. Vectorizes.
-`⊘` | `Halved`/`\\` | `x/2` if it is a number, ... if it is a string. Vectorizes.
+`⊕` | `Incremented`/`++` | `x+1`, casting if it is a string. Vectorizes.
+`⊖` | `Decremented`/`--` | `x-1`, casting if it is a string. Vectorizes.
+`⊗` | `Doubled`/`***` | `x*2`, casting if it is a string. Vectorizes.
+`⊘` | `Halved`/`\\` | `x/2`, casting if it is a string. Vectorizes.
 `ＵＶ` | `PythonEvaluate`/`pyeval` | `eval(x)`.
 
 ### Binary
@@ -64,11 +71,22 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 `◧` | `PadLeft` | The result of left-padding `x` with `y`.
 `◨` | `PadRight` | The result of right-padding `x` with `y`.
 `№` | `Count` | The number of occurrences of `y` in `x`.
+`➙` | `Rule` | Wolfram equivalent of named argument. Also used as match-replacement pair.
+`⧴` | `DelayedRule` | Lazily evaluated rule, currently does nothing.
+`？` | `PatternTest` | Wolfram pattern-matching construct. Matches `x` only when `y` returns truthy.
+`✂` | `Slice` | Every item of `x` starting at index `y`.
+`⊙` | `Any` | `True` if `y` returns truthy for any element in `x` else `False`.
+`⬤` | `All` | `True` if `y` returns truthy for all elements in `x` else `False`. 
+
+### Ternary
+**Operator** | **Verbose** | **Returns**
+---- | ---- | ----
+`✂` | `Slice` | Every item of `x` starting at index `y` until (but not including) index `z`.
 
 ### Quaternary
 **Operator** | **Verbose** | **Returns**
 ---- | ---- | ----
-`✂` | `Slice` | Every `a` items of `x` starting at `y` until (but not including) `z`.
+`✂` | `Slice` | Every `a` items of `x` starting at index `y` until (but not including) index `z`.
 
 ## Lazy
 ### Binary
@@ -88,4 +106,6 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 ---- | ---- | ---- | ----
 `ＫＤ` | `PeekDirection` | `exp dir` | The cells in a line of length `x` in the direction `y` from the cursor, including the cell under the cursor.
 `Ｅ` | `Each`/`Map` | `exp exp` | An array `arr` where `arr[i]` is `y(x[i])`. During evaluation of `y`, the loop variable and index are stored in the first two free variables in `ικλμνξπρςστυφχψωαβγδεζηθ`.
+`▷` | `EvaluateVariable`/`evalvar` | `exp lst` | Runs the function in the variable `x` with `y` as its arguments.
+`▷` | `EvaluateVariable`/`evalvar` | `exp exp` | `evalvar` with `y` as its sole argument.
 `ＵＰ` | `PythonFunction` | `str lst` | Gets the function with a return value `x` from Python, and runs it with `y` as arguments.

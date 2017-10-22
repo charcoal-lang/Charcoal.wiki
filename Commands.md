@@ -138,8 +138,8 @@ None | `Move` | `dir` | Move the cursor one character in the direction of `x`.
 ---- | ---- | ---- | ----
 `Ｖ` | `Evaluate`/`eval` | `str` | Evaluates `x` as Charcoal code.
 `ＵＰ` | `PythonFunction` | `str lst` | Gets the function with no return value `x` from Python, and runs it with `y` as arguments. 
-`Ａ` | `Assign` | `exp var` | Assigns the result of `x` to `y`.
-`Ａ§` | `AssignAtIndex` | `exp exp exp` | Assigns the result of `z` to the `y`th element of `x`.
+`≔` | `Assign` | `exp var` | Assigns the result of `x` to `y`.
+`§≔` | `AssignAtIndex` | `exp exp exp` | Assigns the result of `z` to the `y`th element of `x`.
 `⊞` | `Push` | `exp exp` | Pushes `y` to `x`.
 `≡` | `switch` | `exp {exp bdy}` | Depending on the value of `x`, executes `z` where `x == y`.
 `≡` | `switch` | `exp {exp bdy} bdy` | Depending on the value of `x`, executes `z` where `x == y` or `a` if `x` does not match any `y`.

@@ -39,7 +39,7 @@ Integer | `int` | A run of `⁰¹²³⁴⁵⁶⁷⁸⁹` | A run of `0123456789`
 String | `str` | A run of ASCII printables (` ` to `~`), or a compressed string (more about this later) | A string delimited with `"` or `'`, processed with Unicode unescaping
 Variable | `var` | One of `αβγδεζηθικλμνξπρσςτυφχψω` | One of `abgdezhciklmnxprstufko`
 Literal | `lit` | An `int`, `str`, or `var` | An `int`, `str`, or `var`
-Direcion | `dir` | One of `←↑→↓↖↗↘↙` | One of `:Left`, `:Right`, `:Up`, `:Down`, `:UpLeft`, `:UpRight`, `:DownLeft` and `:DownRight`.
+Direction | `dir` | One of `←↑→↓↖↗↘↙` | One of `:Left`, `:Right`, `:Up`, `:Down`, `:UpLeft`, `:UpRight`, `:DownLeft` and `:DownRight`.
 Multidirection | `mdr` | A run of `+X*\|-\/<>^KLTVY7¬←↑→↓↖↗↘↙` | A run of `:+`, `:X`, `:All`, `:Vertical`, `:Horizontal`, `:\ `, `:/`, `:<`, `:>`, `:^`, `:K`, `:L`, `:T`, `:V`, `:Y`, `:7`, `:¬`, `:Left`, `:Right`, `:Up`, `:Down`, `:UpLeft`, `:UpRight`, `:DownLeft` and `:DownRight`.
 Command | `cmd` | See [[Commands]]. | See [[Commands]].
 Operator | `op` | See [[Operators]]. | See [[Operators]].

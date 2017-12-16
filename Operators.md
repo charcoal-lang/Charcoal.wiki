@@ -11,23 +11,23 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 `ＫＭ` | `PeekMoore` | Cells in a Moore neighborhood around the cursor
 `ＫＶ` | `PeekVonNeumann` | Cells in a Von Neumann neighborhood around the cursor.
 `ＫＫ` | `Peek` | The character under the cursor.
-`ⅈ` | `x`/`i` | Current cursor x-position.
-`ⅉ` | `y`/`j` | Current cursor y-position.
+`ⅈ` | `x` | Current cursor x-position.
+`ⅉ` | `y` | Current cursor y-position.
 
 ### Unary
 **Operator** | **Verbose** | **Returns**
 ---- | ---- | ----
-`±` | `Negate` | `-x`.
+`±` | `Negate` | `-x`. Vectorizes.
 `Ｌ` | `Length` | The length of `x`.
 `¬` | `Not` | `False` if `x` is truthy, else `True` if `x` is falsy.
 `Ｉ` | `Cast` | `x` as a string if it is a number, or `x` as a number if it is a string.
 `‽` | `Random` | A random integer between 0 and `x`, each number having equal chance to appear, or a randomly selected character if `x` is a string or a random element if `x` is a list.
 `Ｖ` | `Evaluate`/`eval` | The result after executing `x` as a string.
 `⊟` | `Pop` | The last value in `x`, after removing it from `x`.
-`↧` | `Lowercase` | The lowercase equivalent of `x` if it has one.
-`↥` | `Uppercase` | The uppercase equivalent of `x` if it has one.
-`⌊` | `Minimum`/`min`/`Floor` | The minimum value in `x`.
-`⌈` | `Maximum`/`max`/`Ceiling`/`ceil` | The maximum value in `x`.
+`↧` | `Lowercase` | The lowercase equivalent of `x` if it has one. Vectorizes.
+`↥` | `Uppercase` | The uppercase equivalent of `x` if it has one. Vectorizes.
+`⌊` | `Minimum`/`min`/`Floor` | The minimum value in `x`, or the floor of `x` if it is a number.
+`⌈` | `Maximum`/`max`/`Ceiling`/`ceil` | The maximum value in `x`, or the ceiling of `x` if it is a number.
 `℅` | `Character`/`Ordinal`/`chr`/`ord` | The character code of `x` if `x` is a character, or the character `x` is the character code of if `x` is an integer.
 `⮌` | `Reverse` | `x` reversed.
 `≕` | `GetVariable`/`getvar` | The value of the variable `x`.
@@ -37,7 +37,7 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 `…` | `Range` | Range from 0 to `x`, excluding `x`.
 `…·` | `InclusiveRange` | Range from 0 to `x`, including `x`.
 `～` | `BitwiseNot` | The 2's complement of `x`.
-`↔` | `Absolute`/`abs` | `abs(x)`.
+`↔` | `Absolute`/`abs` | `abs(x)`. Vectorizes.
 `Σ` | `Sum` | The sum of all elements in `x` if it is an array, digital sum if it is a number, sum of all numbers or digital sum if it is a string depending on whether it can be parsed as a single number.
 `Π` | `Product` | The product of all elements in `x` if it is an array, digital product if it is a number, product of all numbers or digital product if it is a string depending on whether it can be parsed as a single number.
 `⊕` | `Incremented`/`++` | `x+1`, casting if it is a string. Vectorizes.

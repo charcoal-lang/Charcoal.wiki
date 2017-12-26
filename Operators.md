@@ -65,7 +65,7 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 `§` | `AtIndex` | `x[y]`, wrapping if needed.
 `⊞Ｏ` | `PushOperator` | `x` after pushing `y` to `x`.
 `⪫` | `Join` | The result of joining `x` with `y`.
-`⪪` | `Split` | The result of splitting `x` with `y`.
+`⪪` | `Split` | The result of splitting `x` with `y` if `y` is a string, or `x` split into pieces of length `y` if `y` is an number.
 `⌕Ａ` | `FindAll` | The indices of `y` in `x`.
 `⌕` | `Find` | The index of `y` in `x`.
 `◧` | `PadLeft` | The result of left-padding `x` with `y`.

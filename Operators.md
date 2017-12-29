@@ -75,8 +75,8 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 `⧴` | `DelayedRule` | Lazily evaluated rule, currently does nothing.
 `？` | `PatternTest` | Wolfram pattern-matching construct. Matches `x` only when `y` returns truthy.
 `✂` | `Slice` | Every item of `x` starting at index `y`.
-`⊙` | `Any` | `True` if `y` returns truthy for any element in `x` else `False`.
-`⬤` | `All` | `True` if `y` returns truthy for all elements in `x` else `False`. 
+`↨`| `Base` | `x` converted from (if an array) or to base `y`.
+`⍘` | `BaseString` | `x` converted from (if a string) or to base `y`, up to base 62, using digits, lowercase letters and uppercase letters.
 
 ### Ternary
 **Operator** | **Verbose** | **Returns**
@@ -106,6 +106,10 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 ---- | ---- | ---- | ----
 `ＫＤ` | `PeekDirection` | `exp dir` | The cells in a line of length `x` in the direction `y` from the cursor, including the cell under the cursor.
 `Ｅ` | `Each`/`Map` | `exp exp` | An array `arr` where `arr[i]` is `y(x[i])`. During evaluation of `y`, the loop variable and index are stored in the first two free variables in `ικλμνξπρςστυφχψωαβγδεζηθ`.
+`⭆` | `StringMap` | `str exp` | A string `str` formed from the concatenation of `y(x[i])` for all characters in `x`. During evaluation of `y`, the loop variable and index are stored in the first two free variables in `ικλμνξπρςστυφχψωαβγδεζηθ`.
+`⊙` | `Any`/`Some` | `exp exp` | `True` if `y` returns truthy for any element in `x` else `False`. During evaluation of `y`, the loop variable and index are stored in the first two free variables in `ικλμνξπρςστυφχψωαβγδεζηθ`.
+`⬤` | `All`/`Every` | `exp exp` | `True` if `y` returns truthy for all elements in `x` else `False`. During evaluation of `y`, the loop variable and index are stored in the first two free variables in `ικλμνξπρςστυφχψωαβγδεζηθ`.
+`Φ` | `Filter` | `exp exp` | An array `arr` containing all the values in `x` where `y` returns truthy. During evaluation of `y`, the loop variable and index are stored in the first two free variables in `ικλμνξπρςστυφχψωαβγδεζηθ`.
 `▷` | `EvaluateVariable`/`evalvar` | `exp lst` | Runs the function in the variable `x` with `y` as its arguments.
 `▷` | `EvaluateVariable`/`evalvar` | `exp exp` | `evalvar` with `y` as its sole argument.
 `ＵＰ` | `PythonFunction` | `str lst` | Gets the function with a return value `x` from Python, and runs it with `y` as arguments.

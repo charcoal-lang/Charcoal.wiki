@@ -84,19 +84,23 @@ There are three kinds of control flow statements (five if you count variants wit
 
 ### Succinct
 
-`¿<condition : exp><if_true : bdy><if_false : bdy>`  
-`Ｆ<iterable : exp><body : bdy>`  
-`Ｗ<condition : exp><body : bdy>`  
-`ＨＦ<delay : exp><iterable : exp><body : bdy>`  
-`ＨＷ<delay : exp><condition : exp><body : bdy>`
+```
+¿<condition : exp><if_true : bdy><if_false : bdy>
+Ｆ<iterable : exp><body : bdy>
+Ｗ<condition : exp><body : bdy>
+ＨＦ<delay : exp><iterable : exp><body : bdy>
+ＨＷ<delay : exp><condition : exp><body : bdy>
+```
 
 ### Verbose
 
-`if (<condition : exp>) <if_true : bdy><if_false : bdy>`  
-`for (<iterable : exp>) <body : bdy>`  
-`while (<condition : exp>) <body : bdy>`
-`RefreshFor(<delay : exp><iterable : exp>_<body : bdy>`  
-`RefreshWhile(<delay : exp><condition : exp>)<body : bdy>`
+```
+if (<condition : exp>) <if_true : bdy><if_false : bdy>
+for (<iterable : exp>) <body : bdy>
+while (<condition : exp>) <body : bdy>
+RefreshFor(<delay : exp><iterable : exp>_<body : bdy>` 
+RefreshWhile(<delay : exp><condition : exp>)<body : bdy>
+```
 
 ## Input
 Charcoal tries three things to try to get a list of input

@@ -47,8 +47,10 @@ Dyad | `dy` | A dyadic operator. | A dyadic operator.
 Monad | `mn` | A monadic operator. | A monadic operator.
 Nilad | `nl` | A niladic operator. | A niladic operator.
 Expression | `exp` | A `lit`, `lst`, `dy exp exp`, `mn exp`, or `nl`
+Wolfram expression | `wex` | An `exp` or any of various Wolfram objects
 Body | `bdy` | A command, or multiple commands surrounded by `«»` | A command, or multiple commands surrounded by `{}`
-List | `lst` | A list of `lit`, delimited by `⟦⟧` | | A list of `lit`, delimited by `[]`
+List | `lst` | A list of `exp`, delimited by `⟦⟧` | | A list of `exp`, delimited by `[]`
+Wolfram list | `wls` | A list of `wex`, delimited by `⟦⟧` | | A list of `wex`, delimited by `[]`
 Arrow list | `dls` | A list of `dir`, delimited by `⟦⟧` | | A list of `arw`, delimited by `[]`
 Separator | `sep` | `¦` | One of `,;`
 

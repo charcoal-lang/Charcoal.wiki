@@ -1,8 +1,7 @@
 There are commands for many functions useful to ASCII-art. These are listed below. Arguments are `x`, `y`, `z` and `a` respectively. Argument types in `{}` denote that multiple can be given.
 
 ### Input
-
-**Command** | **Verbose** | **Argument types** | **Function**
+** | **Verbose** | **Argument types** | **Function**
 ---- | ---- | ---- | ----
 `Ｓ` | `InputString` | `var` | Stores the next string input as a string in `x`.
 `Ｎ` | `InputNumber` | `var` | Stores the next string input as a number in `x`.
@@ -136,8 +135,10 @@ None | `Move` | `dir` | Move the cursor one character in the direction of `x`.
 ### Miscellaneous
 **Command** | **Verbose** | **Argument types** | **Function**
 ---- | ---- | ---- | ----
-`Ｖ` | `Evaluate`/`eval` | `str` | Evaluates `x` as Charcoal code.
 `ＵＰ` | `PythonFunction` | `str lst` | Gets the function with no return value `x` from Python, and runs it with `y` as arguments. 
+`▶` | `ExecuteVariable`/`execvar` | `var wls` | Executes function or Charcoal function stored in `x` with `y` as arguments.
+`▶` | `ExecuteVariable`/`execvar` | `var wex` | Executes function or Charcoal function stored in `x` with `y` as argument.
+`ＵＸ` | `PythonExecute`/`pyexec` | `str` | Executes `x` as Python code.
 `≔` | `Assign` | `exp var` | Assigns the result of `x` to `y`.
 `§≔` | `AssignAtIndex` | `exp exp exp` | Assigns the result of `z` to the `y`th element of `x`.
 `⊞` | `Push` | `exp exp` | Pushes `y` to `x`.

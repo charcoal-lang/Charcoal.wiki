@@ -1,7 +1,7 @@
 There are commands for many functions useful to ASCII-art. These are listed below. Arguments are `x`, `y`, `z` and `a` respectively. Argument types in `{}` denote that multiple can be given.
 
 ### Input
-** | **Verbose** | **Argument types** | **Function**
+**Command** | **Verbose** | **Argument types** | **Function**
 ---- | ---- | ---- | ----
 `Ｓ` | `InputString` | `var` | Stores the next string input as a string in `x`.
 `Ｎ` | `InputNumber` | `var` | Stores the next string input as a number in `x`.

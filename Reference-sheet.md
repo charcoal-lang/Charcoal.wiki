@@ -71,12 +71,12 @@ Other strings delimited by `””` are various types of compressed strings. Bel
 
 **Charcode** | **Character** | **Method**
 ---- | ---- | ----
-120 | `x` | Raw (All characters in the codepage are escaped)
-121 | `y` | Dictionary (Unimplemented)
-122 | `z` | Charset (The character set is stored and indexed into)
-123 | `{` | Run-length encoding
-124 | `\|` | Brotli compression
-125 | `}` | LZMA compression
+120 | `y` | Raw (All characters in the codepage are escaped)
+121 | `z` | Dictionary (Unimplemented)
+122 | `{` | Charset (The character set is stored and indexed into)
+123 | `\|` | Run-length encoding
+124 | `}` | Brotli compression
+125 | `~` | LZMA compression
 
 ## Commands
 Pretty simple. In succinct mode it's just `<command><arguments : var>`, in verbose mode it's just `<command>(<arguments : var>)`. See more [here|Commands].

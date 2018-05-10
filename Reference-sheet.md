@@ -39,8 +39,8 @@ Integer | `int` | A run of `⁰¹²³⁴⁵⁶⁷⁸⁹` | A run of `0123456789`
 String | `str` | A run of ASCII printables (` ` to `~`), or a compressed string (more about this later) | A string delimited with `"` or `'`, processed with Unicode unescaping
 Variable | `var` | One of `αβγδεζηθικλμνξπρσςτυφχψω` | One of `abgdezhciklmnxprstufko`
 Literal | `lit` | An `int`, `str`, or `var` | An `int`, `str`, or `var`
-Direction | `dir` | One of `←↑→↓↖↗↘↙` | One of `:Left`, `:Right`, `:Up`, `:Down`, `:UpLeft`, `:UpRight`, `:DownLeft` and `:DownRight`.
-Multidirection | `mdr` | A run of `+X*\|-\/<>^KLTVY7¬←↑→↓↖↗↘↙` | A run of `:+`, `:X`, `:All`, `:Vertical`, `:Horizontal`, `:\ `, `:/`, `:<`, `:>`, `:^`, `:K`, `:L`, `:T`, `:V`, `:Y`, `:7`, `:¬`, `:Left`, `:Right`, `:Up`, `:Down`, `:UpLeft`, `:UpRight`, `:DownLeft` and `:DownRight`.
+Direction | `dir` | One of `←↑→↓↖↗↘↙`, or `✳`  followed by an expression of any type. | One of `:Left`, `:Right`, `:Up`, `:Down`, `:UpLeft`, `:UpRight`, `:DownLeft` and `:DownRight`, or `Direction` followed by an expression of any type.
+Multidirection | `mdr` | A run of `+X*\|-\/<>^KLTVY7¬←↑→↓↖↗↘↙`, or `✳✳`  followed by an expression of any type. | A run of `:+`, `:X`, `:All`, `:Vertical`, `:Horizontal`, `:\ `, `:/`, `:<`, `:>`, `:^`, `:K`, `:L`, `:T`, `:V`, `:Y`, `:7`, `:¬`, `:Left`, `:Right`, `:Up`, `:Down`, `:UpLeft`, `:UpRight`, `:DownLeft` and `:DownRight`, or `Directions` followed by an expression of any type.
 Command | `cmd` | See [[Commands]]. | See [[Commands]].
 Operator | `op` | See [[Operators]]. | See [[Operators]].
 Dyad | `dy` | A dyadic operator. | A dyadic operator.

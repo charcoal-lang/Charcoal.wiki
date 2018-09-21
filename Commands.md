@@ -44,7 +44,7 @@ None | `Move` | `dir` | Move the cursor one character in the direction of `x`.
 `↷` | `PivotRight` | `num` | Rotate the cursor 45 degrees clockwise `x` times.
 `↶` | `PivotLeft` | | Rotate the cursor 90 degrees left.
 `↷` | `PivotRight` | | Rotate the cursor 90 degrees right.
-`Ｊ` | `Jump` | `num num` | Jump `x` characters right, `y` characters down.
+`Ｍ` | `Move`/`Jump` | `num num` | Jump `x` characters right, `y` characters down.
 `Ｊ` | `JumpTo` | `num num` | Jump to the position `x` characters right, `y` characters down from the original position.
 
 ### High-level canvas operation

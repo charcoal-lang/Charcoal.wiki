@@ -1,5 +1,7 @@
 Charcoal uses a custom code page. This means that its commands can be considered to take one byte apiece, even though many of them are Unicode characters.
 
+Note that the byte `0xFF` indicates the start of a multi-byte character, which encodes all Unicode codepoints not in Charcoal's codepage.
+
 The code page is currently under construction. Expect ongoing changes and additions.
 
 |       |\_0|\_1|\_2|\_3|\_4|\_5|\_6|\_7|\_8|\_9|\_A|\_B|\_C|\_D|\_E|\_F
@@ -19,4 +21,4 @@ The code page is currently under construction. Expect ongoing changes and additi
 |**C\_**| |`Ａ`|`Ｂ`|`Ｃ`|`Ｄ`|`Ｅ`|`Ｆ`|`Ｇ`|`Ｈ`|`Ｉ`|`Ｊ`|`Ｋ`|`Ｌ`|`Ｍ`|`Ｎ`|`Ｏ`
 |**D\_**|`Ｐ`|`Ｑ`|`Ｒ`|`Ｓ`|`Ｔ`|`Ｕ`|`Ｖ`|`Ｗ`|`Ｘ`|`Ｙ`|`Ｚ`|`⟦`|`∕`|`⟧`| |`…`
 |**E\_**|`´`|`α`|`β`|`χ`|`δ`|`ε`|`φ`|`γ`|`η`|`ι`| |`κ`|`λ`|`μ`|`ν`|`¤`
-|**F\_**|`π`|`θ`|`ρ`|`σ`|`τ`|`υ`|`ς`|`ω`|`ξ`|`ψ`|`ζ`|`⦃`| |`⦄`|`～`|`�`
+|**F\_**|`π`|`θ`|`ρ`|`σ`|`τ`|`υ`|`ς`|`ω`|`ξ`|`ψ`|`ζ`|`⦃`| |`⦄`|`～`|

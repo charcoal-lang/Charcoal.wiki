@@ -19,7 +19,7 @@ None | `--cs`, `--canvasstep` | `int` | Changes canvas step interval in millisec
 None | `--de`, `--decode` | `boolean` | Turn encoded (pseudo-single-byte-code-page) code into unicode code.
 `-e` | `--normalencoding` | `boolean` | Parse input using Charcoal's custom codepage.
 `-a` | `--astify` | `boolean` | If this is enabled, the AST of the code is printed before it is executed.
-None | `--oa`, `--onlyastify` | `boolean` | If this is enabled, the AST of the code is printed. The code is not executyed.
+None | `--oa`, `--onlyastify` | `boolean` | If this is enabled, the AST of the code is printed. The code is not executed.
 `-p` | `--prompt` | `boolean` | Prompt for input.
 `-r` | `--repl` | `boolean` | Open a REPL instead of interpreting code.
 None | `--rs`, `--restricted` | `boolean` | Disable prompt input, REPL mode, non-raw file input and file output.

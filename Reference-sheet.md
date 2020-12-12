@@ -7,7 +7,7 @@ There are many flags you can use to specify how you want to use Charcoal.
 ---- | ---- | ---- | ----
 None | None | `str` | Path to the file of code. If the file extension is `.cl`, the file extension can be excluded.
 `-h` | `--help` | `boolean` | Show command-line usage help and exit.
-None | `--cg`, `--ppcg` | `boolean` | Output a PPCG post version of the verbose code.
+None | `--cg`, `--ppcg` | `boolean` | Output a PPCG post version of the code, and deverbosifies, if it is verbose.
 `-c` | `--code` | `str` | Code to interpret.
 `-i` | `--input` | `str` | Input(s). If more than one is specified, the program is run with each one as a separate testcase. The interpreter tries to parse each input as a Python list. If this fails, the input is split by newlines if the input has more than one line, else it is split by spaces.
 `-o` | `--output` | `str` | Outputs. If this is used, the interpreter will how many testcases produce expected output.

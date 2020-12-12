@@ -12,6 +12,8 @@ These are any Greek lowercase letter: `αβγδεζηθικλμνξπρσςτυ�
 ## Arrows
 These are any Unicode arrow: `←↑→↓↖↗↘↙`. In verbose mode, these are spelled out in words using `Up`/`Down` and/or `Left/Right`, prefixed with a `:`. Some commands accept multidirectional characters, which are any of `+X*|-\/<>^KLTVY7¬`. In verbose mode, these are simply prefixed with a `:`
 
+`Direction` (`✳`) and `Directions` (`✳✳`) Return a direction value for integers `[0-7]`, mapped to `[:Right,:Upright,:Up,:UpLeft,:Left,:DownLeft,:Down,:DownRight]`. `Directions` takes integer arrays instead of single integers.
+
 ## Commands and Operators
 These are prefix. More information can be found [[here (for commands)|Commands]] and [[here (for operators)|Operators]].
 

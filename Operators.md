@@ -44,6 +44,7 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 `⊖` | `Decremented`/`--` | `x-1`, casting if it is a string. Vectorizes.
 `⊗` | `Doubled`/`***` | `x*2`, casting if it is a string. Vectorizes.
 `⊘` | `Halved`/`\\` | `x/2`, casting if it is a string. Vectorizes.
+`✳` | `Direction` | Returns a direction value for integers `[0-7]`, mapped to `[:Right,:Upright,:Up,:UpLeft,:Left,:DownLeft,:Down,:DownRight]`
 `ＵＶ` | `PythonEvaluate`/`pyeval` | `eval(x)`.
 
 ### Binary

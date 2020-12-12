@@ -7,31 +7,32 @@ There are many flags you can use to specify how you want to use Charcoal.
 ---- | ---- | ---- | ----
 None | None | `str` | Path to the file of code. If the file extension is `.cl`, the file extension can be excluded.
 `-h` | `--help` | `boolean` | Show command-line usage help and exit.
-None | `--ppcg` | None | Output a PPCG post version of the verbose code.
+None | `--cg`, `--ppcg` | None | Output a PPCG post version of the verbose code.
 `-c` | `--code` | `str` | Code to interpret.
 `-i` | `--input` | `str` | Input(s). If more than one is specified, the program is run with each one as a separate testcase. The interpreter tries to parse each input as a Python list. If this fails, the input is split by newlines if the input has more than one line, else it is split by spaces.
 `-o` | `--output` | `str` | Outputs. If this is used, the interpreter will how many testcases produce expected output.
-`-rif` | `--rawinputfile` | `str` | Path to a file with raw input, treated as a singular input.
-`-if` | `--inputfile` | `str` | Path to a file with input, parsed the same way as input, but treated as multiple inputs.
-`-of` | `--outputfile` | `str` | Path to a file with output, parsed the same way as input.
-`-qt` | `--quiettesting` | `boolean` | If this is enabled, testcase output will not be shown.
-`-cs` | `--canvasstep` | `int` | Changes canvas step interval in milliseconds (default 500).
+None | `--rif`, `--rawinputfile` | `str` | Path to a file with raw input, treated as a singular input.
+None | `--if`, `--inputfile` | `str` | Path to a file with input, parsed the same way as input, but treated as multiple inputs.
+None | `--of`, `--outputfile` | `str` | Path to a file with output, parsed the same way as input.
+None | `--qt`, `--quiettesting` | `boolean` | If this is enabled, testcase output will not be shown.
+None | `--cs`, `--canvasstep` | `int` | Changes canvas step interval in milliseconds (default 500).
+None | `--de`, `--decode` | `boolean` | Turn encoded (pseudo-single-byte-code-page) code into unicode code.
 `-e` | `--normalencoding` | `boolean` | Parse input using Charcoal's custom codepage.
 `-a` | `--astify` | `boolean` | If this is enabled, the AST of the code is printed before it is executed.
-`-oa` | `--onlyastify` | `boolean` | If this is enabled, the AST of the code is printed. The code is not executyed.
+None | `--oa`, `--onlyastify` | `boolean` | If this is enabled, the AST of the code is printed. The code is not executyed.
 `-p` | `--prompt` | `boolean` | Prompt for input.
 `-r` | `--repl` | `boolean` | Open a REPL instead of interpreting code.
-`-rs` | `--restricted` | `boolean` | Disable file I/O and realtime input.
+None | `--rs`, `--restricted` | `boolean` | Disable prompt input, REPL mode, non-raw file input and file output.
 `-w` | `--whitespace` | `boolean` | Ignore all whitespace unless prefixed by a `´`.
 `-Wam` | `--Wambiguities` | `boolean` | Warn of any code that is ambiguous to parse.
 `-s` | `--stepcanvas` | `boolean` | Pause canvas every time it is changed.
-`-nt` | `--nothrottle` | `boolean` | Don't throttle `Dump`.
-`-dv` | `--deverbosify` | `boolean` | Turn verbose code into normal code.
+None | `--nt`, `--nothrottle` | `boolean` | Don't throttle `Dump`.
+None | `--dv`, `--deverbosify` | `boolean` | Turn verbose code into normal code.
 `-v` | `--verbose` | `boolean` | Run code, assuming it is written in verbose mode.
-`-sl` | `--showlength` | `boolean` | Show the length of the code.
+None | `--sl`, `--showlength` | `boolean` | Show the length of the code.
 `-t` | `--test` | `boolean` | Run unit tests and exit.
-`-dc` | `--disablecompression` | `boolean` | Disable compression when deverbosifying code.
-`-hd` | `--hexdump` | `boolean` | Show the xxd hexdump of the code.
+None | `--dc`, `--disablecompression` | `boolean` | Disable compression when deverbosifying code.
+None | `--hd`, `--hexdump` | `boolean` | Show the xxd hexdump of the code.
 
 ## Types
 **Name** | **Short form** | **Succinct mode** | **Verbose mode**

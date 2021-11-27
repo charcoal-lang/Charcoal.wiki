@@ -18,7 +18,7 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 **Operator** | **Verbose** | **Returns**
 ---- | ---- | ----
 `±` | `Negate` | `-x`. Vectorizes.
-`Ｌ` | `Length` | The length of `x`.
+`Ｌ` | `Length` | The length of `x`, cast to a string if a number.
 `¬` | `Not` | `False` if `x` is truthy, else `True` if `x` is falsy.
 `Ｉ` | `Cast` | `x` as a string if it is a number, or `x` as a number if it is a string.
 `‽` | `Random` | A random integer between 0 and `x`, each number having equal chance to appear, or a randomly selected character if `x` is a string or a random element if `x` is a list.
@@ -29,14 +29,14 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 `⌊` | `Minimum`/`min`/`Floor` | The minimum value in `x`, or the floor of `x` if it is a number.
 `⌈` | `Maximum`/`max`/`Ceiling`/`ceil` | The maximum value in `x`, or the ceiling of `x` if it is a number.
 `℅` | `Character`/`Ordinal`/`chr`/`ord` | The character code of `x` if `x` is a character, or the character `x` is the character code of if `x` is an integer.
-`⮌` | `Reverse` | `x` reversed.
+`⮌` | `Reverse` | `x` reversed. Also works on non-negative integers.
 `≕` | `GetVariable`/`getvar` | The value of the variable `x`.
 `″` | `Repeated` | Wolfram pattern-matching construct matching one or more of `x`.
 `‴` | `RepeatedNull` | Wolfram pattern-matching construct matching zero or more of `x`.
 `✂` | `Slice` | A new iterable containing the elements of `x`, if this is implemented in the underlying Python class.
 `…` | `Range` | Range from 0 to `x`, excluding `x`.
 `…·` | `InclusiveRange` | Range from 0 to `x`, including `x`.
-`～` | `BitwiseNot` | The 2's complement of `x`.
+`～` | `BitwiseNot` | The 2's complement of `x` if `x` is an integer, or can be cast from string to integer.
 `↔` | `Absolute`/`abs` | `abs(x)`. Vectorizes.
 `Σ` | `Sum` | The sum of all elements in `x` if it is an array, digital sum if it is a number, sum of all numbers or digital sum if it is a string depending on whether it can be parsed as a single number.
 `Π` | `Product` | The product of all elements in `x` if it is an array, digital product if it is a number, product of all numbers or digital product if it is a string depending on whether it can be parsed as a single number.
@@ -45,19 +45,22 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 `⊗` | `Doubled`/`***` | `x*2`, casting if it is a string. Vectorizes.
 `⊘` | `Halved`/`\\` | `x/2`, casting if it is a string. Vectorizes.
 `ＵＶ` | `PythonEvaluate`/`pyeval` | `eval(x)`.
+`₂` | `SquareRoot` | `sqrt(x)`.
 
 ### Binary
 **Operator** | **Verbose** | **Returns**
 ---- | ---- | ----
 `⁺` | `Add`/`Plus` | `x+y`. Vectorizes.
-`⁻` | `Subtract`/`Minus` |  `x-y`, or `x` with `y` deleted if both `x` and `y` are strings. Vectorizes.
-`×` | `Multiply`/`Times` | `x*y`. Vectorizes.
+`⁻` | `Subtract`/`Minus` |  `x-y`, or `x` with `y` deleted if both `x` and `y` are strings, or `x` with instances of elements of `y` removed if both `x` and `y` are lists. Vectorizes.
+`×` | `Multiply`/`Times` | `x*y`, or `x` extended to length `len(x)*y` if one is a string. Vectorizes.
 `÷` | `IntDivide`/`IntegerDivide` | `x//y`. Vectorizes.
-`∕` | `Divide` | `x/y`, or `x` split by `y` if `x` and `y` are strings, or `x` reduced using `y` if `y` is a function. Vectorizes.
+`∕` | `Divide` | `x/y`, or `x` reduced to length `len(x)/y` if one is a string, or `x` split by `y` if `x` and `y` are strings, or `x` reduced using `y` if `y` is a function. Vectorizes.
 `﹪` | `Modulo` | `x%y`. Note that this can be used to format strings.
 `⁼` | `Equals` | Whether `x` is equal to `y`.
 `‹` | `Less` | `<`
 `›` | `Greater` | `>`
+`＆` | `BitwiseAnd` | `&`. Vectorizes.
+`｜` | `BitwiseOr` | `\|`. Vectorizes.
 `…·` | `InclusiveRange` | `[x, y]` over the integers or characters.
 `…` | `Range` | `[x, y)` over the integers or characters.
 `…` | `CycleChop`/`Mold` | `x` repeated and chopped to length `y`.
@@ -75,8 +78,8 @@ Operators are used to modify data and return it, for example to do arithmetic. T
 `⧴` | `DelayedRule` | Lazily evaluated rule, currently does nothing.
 `？` | `PatternTest` | Wolfram pattern-matching construct. Matches `x` only when `y` returns truthy.
 `✂` | `Slice` | Every item of `x` starting at index `y`.
-`↨`| `Base` | `x` converted from (if an array) or to base `y`.
-`⍘` | `BaseString` | `x` converted from (if a string) or to base `y`, up to base 62, using digits, lowercase letters and uppercase letters.
+`↨`| `Base` | `x` converted from (if an array) or to base `y`. Can also be used to evaluate a polynomial.
+`⍘` | `BaseString` | `x` converted from (if a string) or to base `y`, up to base 62, using digits, lowercase letters and uppercase letters, or to base `len(y)` if `y` is a string.
 
 ### Ternary
 **Operator** | **Verbose** | **Returns**
